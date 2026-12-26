@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tested: Unveil</title>
+  <meta name="description" content="What has passed automatic tests, what has opened on a Mac, and what has not been tried on the church’s equipment.">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/touch-icon.png">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="rail">
+    <a href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/unveil-logo-small-white.svg">
+        <img src="images/unveil-logo-small-navy.svg" width="133" height="28" alt="Unveil, home page">
+      </picture>
+    </a>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="tested.html" aria-current="page">Tested</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="title">
+      <svg class="veil" viewBox="0 0 160 160" aria-hidden="true"><path d="M0 0H160C160 96 104 152 0 160Z"/></svg>
+      <div class="pair">
+        <h1>What has been tested</h1>
+        <div class="about">
+          <p class="lede">Build 13 closed as soon as it opened on macOS 14. Build 14 is waiting for its first try on the church’s Macs.</p>
+          <p>Automatic tests find many faults, but they cannot see a projector or hear a microphone. Unveil has not been used in a service.</p>
+      <table>
+        <thead class="unseen"><tr><th scope="col">What</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><th colspan="2" scope="rowgroup">Passed automatic tests</th></tr>
+          <tr><th scope="row">The app</th><td>1,085 tests passed on 26 December 2026</td></tr>
+          <tr><th scope="row">The engine that draws the screens</th><td>730 tests passed on 26 December 2026</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th colspan="2" scope="rowgroup">Opened by an automatic check</th></tr>
+          <tr><th scope="row">A Mac on macOS 26</th><td>The finished app opened. The check proves nothing more.</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th colspan="2" scope="rowgroup">Not yet tried on the church’s equipment</th></tr>
+          <tr><th scope="row">The church’s Macs</th><td>Build 14 is waiting for its first try</td></tr>
+          <tr><th scope="row">Real projectors</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Video cards from DeckLink</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Video over the network with NDI</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Camera delay</th><td>Not yet measured</td></tr>
+          <tr><th scope="row">Microphone for spoken Bible references</th><td>Not yet tried</td></tr>
+        </tbody>
+      </table>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>
+    <p>Free software under GPL 3.</p>
+  </footer>
+</body>
+</html>

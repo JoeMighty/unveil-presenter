@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unveil: church presentation software</title>
+  <meta name="description" content="Unveil puts songs, Scripture, slides and video on every screen in church, from one window. Made for Transformation Church.">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/touch-icon.png">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="rail">
+    <a href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/unveil-logo-small-white.svg">
+        <img src="images/unveil-logo-small-navy.svg" width="133" height="28" alt="Unveil, home page">
+      </picture>
+    </a>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="tested.html">Tested</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="opening">
+      <svg class="veil" viewBox="0 0 160 160" aria-hidden="true"><path d="M0 0H160C160 96 104 152 0 160Z"/></svg>
+      <div class="words">
+        <h1>Songs, Scripture and video on every screen in church, from one window.</h1>
+        <p class="line">Make it plain.</p>
+      </div>
+      <div class="view">
+        <picture>
+          <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="images/phone-dark.webp" width="566" height="476">
+          <source media="(max-width: 700px)" srcset="images/phone-light.webp" width="566" height="476">
+          <source media="(prefers-color-scheme: dark)" srcset="images/live-dark.webp">
+          <img src="images/live-light.webp" width="1920" height="1080" alt="The Live screen of Unveil during a hymn. The slide on the screens has a red frame and the word Live. The next slide has a green frame and the word Next. Small pictures on the right show the room, the stream and the stage.">
+        </picture>
+      </div>
+    </div>
+    <div class="caption">
+      <p class="second">The Live screen, with sample content.</p>
+      <a class="go by-day" href="images/live-light.webp">Open the whole picture</a>
+      <a class="go by-night" href="images/live-dark.webp">Open the whole picture</a>
+    </div>
+
+    <section class="block reasons" aria-labelledby="sunday">
+      <h2 class="quiet" id="sunday">Three things that matter on a Sunday</h2>
+      <div class="pair">
+        <h3>The words stay up</h3>
+        <p>The screens are drawn apart from the operator window. If the window closes, the picture is meant to stay where it is. A whole service runs without the internet.</p>
+      </div>
+      <div class="pair">
+        <h3>The operator decides</h3>
+        <p>The operator always sees what is live and what comes next, in words as well as colour. The space bar shows the next slide. Any clear can be undone.</p>
+      </div>
+      <div>
+        <div class="pair">
+          <h3>Three languages, one slide</h3>
+          <p>English, Malayalam and Hindi can share a slide, line by line in a song and verse by verse in the Bible. The verses are matched, also where the versions number them differently.</p>
+        </div>
+        <div class="pair">
+          <p class="second source">From 1 John 4:8, in three of the Bibles that come with Unveil.</p>
+          <div class="verse">
+            <p>God is love.</p>
+            <p lang="ml">ദൈവം സ്നേഹം തന്നേ.</p>
+            <p lang="hi">परमेश्वर प्रेम है।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block pair" aria-labelledby="today">
+      <h2 id="today">Where it stands today</h2>
+      <div>
+        <dl class="facts">
+          <div><dt>Release</dt><dd>None yet. Unveil has not been used in a service.</dd></div>
+          <div><dt>Built</dt><dd>Songs, Bibles, screens, stage, camera, media and the move from ProPresenter.</dd></div>
+          <div><dt>Next</dt><dd>Build 14 waits for its first try on the church’s Macs. After that come the projectors, the camera and the stream.</dd></div>
+        </dl>
+        <p class="after"><a class="go" href="tested.html">What has been tested</a> <a class="go" href="features.html">What it does</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>
+    <p>Free software under GPL 3.</p>
+  </footer>
+</body>
+</html>
