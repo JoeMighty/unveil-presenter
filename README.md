@@ -75,13 +75,13 @@ All 85 features are on the [Features](https://joemighty.github.io/unveil-present
 
 ## Screenshots
 
-**One press, three pictures.** The operator shows a song once. Every screen gets the version it needs.
+**One press, three pictures.** The operator shows a verse once. Every screen gets the version it needs.
 
 | The room | The stream | The stage |
 | --- | --- | --- |
-| <img src="images/room.webp" alt="The words of a hymn on their background"> | <img src="images/stream.webp" alt="The same words low over a camera picture of a band"> | <img src="images/stage.webp" alt="The words now, the words next, the time and a note"> |
+| <img src="images/room.webp" alt="Psalm 23:1 in English and Malayalam on a plain background"> | <img src="images/stream-two.webp" alt="The same verse low over a camera picture of an open Bible"> | <img src="images/stage.webp" alt="The same verse, the next song and a timer"> |
 
-<p align="center"><sub>Drawn by Unveil. A photo by <a href="https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-stage-cv8QlSUhiyU">Keagan Henman</a> on Unsplash stands in for the live camera.</sub></p>
+<p align="center"><sub>Drawn by Unveil. Photos by <a href="https://unsplash.com/photos/person-standing-while-opening-book-on-stage-2wGjjX8Qb-g">Nycholas Benaia</a> and <a href="https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-stage-cv8QlSUhiyU">Keagan Henman</a> on Unsplash stand in for the live camera.</sub></p>
 
 **Backgrounds between the slides.** A video for the verses, another for the chorus.
 
@@ -92,10 +92,10 @@ All 85 features are on the [Features](https://joemighty.github.io/unveil-present
   </picture>
 </p>
 
-**Several languages.** The same verse in English and Malayalam, on the stream.
+**A style for the stream.** English and Hindi on slanted bars, over the camera.
 
 <p align="center">
-  <img src="images/stream-two.webp" alt="Psalm 23:1 in English and Malayalam, side by side in a bar low on a camera picture" width="960">
+  <img src="images/stream-slanted.webp" alt="A verse of Amazing Grace with Hindi below each line, on slanted bars over a camera picture of a band" width="960">
 </p>
 
 **Simple view.** Only what a volunteer needs during the service.
