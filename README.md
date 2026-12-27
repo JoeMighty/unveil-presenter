@@ -23,15 +23,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-1%2C492_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,492 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C061_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,061 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-85-18265E?style=plastic&amp;labelColor=0E1738" alt="85 features">
+  <img src="https://img.shields.io/badge/App_tests-1%2C528_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,528 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C108_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,108 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-90-18265E?style=plastic&amp;labelColor=0E1738" alt="90 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
 </p>
 
-<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/changes.html">Changes</a></p>
+<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
 
 <p align="center">
   <picture>
@@ -45,10 +45,10 @@
 
 | | |
 | --- | --- |
-| **App tests** | 1,492 passed on 27 December 2026 |
-| **Engine tests** | 1,061 passed on 27 December 2026 |
-| **App and engine together** | 211 passed on 27 December 2026 |
-| **Features** | 85 in the app |
+| **App tests** | 1,528 passed on 27 December 2026 |
+| **Engine tests** | 1,108 passed on 27 December 2026 |
+| **App and engine together** | 213 passed on 27 December 2026 |
+| **Features** | 90 in the app |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
 
@@ -71,7 +71,7 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 85 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 90 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
@@ -142,10 +142,10 @@ A phase is passed only when its test on the church's own equipment passes. Featu
 
 | Phase | Goal | Status |
 | --- | --- | --- |
-| 0 | Installs and updates itself | **In progress:** waiting for the first try on the church's Macs |
-| 1 | Proven on the church's own equipment | Built, tests in church to come |
+| 0 | Installs and updates itself | **In progress:** it opens on the church's Mac. A song on a second screen and an update are next |
+| 1 | Proven on the church's own equipment | Built. NDI to OBS works, the other tests in church are to come |
 | 2 | Malayalam and Hindi | Built, waiting for approval by readers of each language |
-| 3 | Everything the church uses now | Mostly built: MIDI out, conditions on actions and scheduled starts are missing |
+| 3 | Everything the church uses now | Built, waiting for the test in church |
 | 4 | The week before a service | Built, waiting for one real Sunday |
 | 5 | A second computer, practice and remotes | Mostly built: the YouTube player is missing |
 | 6 | Extras, only if needed | Not started |

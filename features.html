@@ -38,12 +38,13 @@
       <div class="pair">
         <h1>What it does, job by job</h1>
         <div class="about">
-          <p class="lede">85 features, all in the app today.</p>
+          <p class="lede">90 features, all in the app today.</p>
           <p>Each one is covered by automatic tests. None has been used in a service yet. <a href="tested.html">What has been tested</a> says what that means, and the <a href="roadmap.html">roadmap</a> has what is still missing.</p>
           <form class="since" hidden>
             <label for="since">Show</label>
             <select id="since">
-              <option value="">All 85 features</option>
+              <option value="">All 90 features</option>
+              <option value="5">New in 0.1.0-beta.5 (5)</option>
               <option value="4">New in 0.1.0-beta.4 (3)</option>
               <option value="3">New in 0.1.0-beta.3 (10)</option>
               <option value="2">New in 0.1.0-beta.2 (46)</option>
@@ -213,9 +214,9 @@
               <h3>Clear one layer</h3>
               <p>Words, media, camera, props, messages and sound each have a clear button. Undo brings them back.</p>
             </li>
-            <li data-beta="1">
-              <h3>A lost display keeps its place</h3>
-              <p>When the cable is back, the picture returns to it. Nothing moves to another screen.</p>
+            <li data-beta="5">
+              <h3>MIDI out</h3>
+              <p>A macro sends a note or a program change to other equipment.</p>
             </li>
           </ul>
         </div>
@@ -228,6 +229,14 @@
               <h3>One press for a whole moment</h3>
               <p>A macro does several things together, from a button or from a slide.</p>
             </li>
+            <li data-beta="5">
+              <h3>Only when it is true</h3>
+              <p>An action can wait for a condition, such as “only before 10:30” or “only while the stream is on”.</p>
+            </li>
+            <li data-beta="5">
+              <h3>Light cues</h3>
+              <p>A button, a slide or a macro calls a cue in Lightkey, on this Mac or another one. Off until someone turns it on.</p>
+            </li>
             <li data-beta="2">
               <h3>Prepare a screen before it exists</h3>
               <p>Set up a projector at home, then connect the real one in church.</p>
@@ -235,6 +244,10 @@
             <li data-beta="2">
               <h3>The same picture on several displays</h3>
               <p>For two projectors that show the same thing.</p>
+            </li>
+            <li data-beta="1">
+              <h3>A lost display keeps its place</h3>
+              <p>When the cable is back, the picture returns to it. Nothing moves to another screen.</p>
             </li>
             <li data-beta="2">
               <h3>Screens over the network</h3>
@@ -481,9 +494,9 @@
               <h3>An emergency message</h3>
               <p>In the room and on the stage, never on the stream. The church approves the words beforehand.</p>
             </li>
-            <li data-beta="2">
-              <h3>A spare computer</h3>
-              <p>It follows the first one and can take over in the middle of a song.</p>
+            <li data-beta="5">
+              <h3>Stream Deck</h3>
+              <p>Real keys for slides, looks, macros and timers, through Bitfocus Companion. They light up with what is on.</p>
             </li>
           </ul>
         </div>
@@ -495,6 +508,14 @@
             <li data-beta="2">
               <h3>Phone remote</h3>
               <p>Next, previous and clear from the floor.</p>
+            </li>
+            <li data-beta="5">
+              <h3>A card that starts by itself</h3>
+              <p>The countdown at 10:25, once the operator has armed it that day. It asks first if something else is on the screens.</p>
+            </li>
+            <li data-beta="2">
+              <h3>A spare computer</h3>
+              <p>It follows the first one and can take over in the middle of a song.</p>
             </li>
             <li data-beta="2">
               <h3>After a power cut</h3>
@@ -609,7 +630,7 @@
         form.querySelector('p').textContent = beta ? `${found} features came with 0.1.0-beta.${beta}.` : '';
         history.replaceState(null, '', beta ? `?version=0.1.0-beta.${beta}` : location.pathname + location.hash);
       };
-      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-4])$/);
+      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-5])$/);
       form.hidden = false;
       since.addEventListener('change', show);
       since.value = asked ? asked[1] : '';
