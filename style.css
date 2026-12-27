@@ -225,6 +225,22 @@ tbody th[scope="row"] { width: 45%; font-weight: 500; }
 tbody th[scope="rowgroup"] { padding-top: 56px; padding-bottom: 16px; border-top: 0; font-size: 1.75rem; line-height: 1.1; font-weight: 600; }
 tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 
+/* Features of one version: the words only. */
+.about .since { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 32px; }
+.since[hidden], .job [hidden], .job[hidden], .index [hidden] { display: none !important; }
+.since label { font-weight: 600; }
+.since select { min-height: 48px; padding: 8px 12px; border: 1px solid var(--second); border-radius: 0; background: var(--page); color: var(--text); font: inherit; }
+.since p { flex-basis: 100%; margin: 0; color: var(--second); }
+.one-version .job figure, .one-version .job .duo, .one-version .job > picture { display: none; }
+.one-version .beside { display: block; margin: 0; }
+.one-version .lead, .one-version .beside .lead { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5em), 1fr)); gap: 0 48px; margin-top: 32px; }
+.one-version .rest { margin-top: 0; border: 0; }
+.one-version .lede + .rest, .one-version .lead[hidden] + .rest, .one-version .beside:has(.lead[hidden]) + .rest { margin-top: 32px; }
+.one-version .lead li { padding: 16px 0 20px; border-top: 1px solid var(--line); }
+.one-version .lead h3, .one-version .beside .lead h3 { font-size: 1.125rem; }
+.one-version .lead p { margin-top: 4px; color: var(--second); font-size: 1rem; }
+.one-version .job + .job { margin-top: 72px; }
+
 /* Roadmap. The line under each group says how real it is: whole, half, thin, dashed. */
 .about .route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 12px; margin-top: 44px; font-size: 1rem; color: var(--second); }
 .route li { padding-top: 12px; border-top: 8px solid var(--link); }
