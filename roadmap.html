@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roadmap: Unveil</title>
-  <meta name="description" content="The seven phases of Unveil in plain words, and the ideas that come after them.">
+  <meta name="description" content="What Unveil can do, what is being built, what comes next and what is planned.">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
@@ -27,7 +27,8 @@
         <li><a href="guides.html">Guides</a></li>
         <li><a href="roadmap.html" aria-current="page">Roadmap</a></li>
         <li><a href="tested.html">Tested</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="changes.html">Changes</a></li>
+        <li class="wide-only"><a href="about.html">About</a></li>
       </ul>
     </nav>
   </header>
@@ -35,121 +36,99 @@
     <div class="title">
       <svg class="veil" viewBox="0 0 160 160" aria-hidden="true"><path d="M0 0H160C160 96 104 152 0 160Z"/></svg>
       <div class="pair">
-        <h1>What comes next</h1>
+        <h1>Roadmap</h1>
         <div class="about">
           <p class="lede">The features are mostly built. The tests in church come next.</p>
-          <p>The work has seven phases. A phase is finished when it passes its test on the church’s own equipment. None has passed yet.</p>
-          <p class="second">There are no dates here. A phase ends when it works.</p>
+          <p>Shipped means that it is in a test build and passes its automatic tests. The church has not used it in a service yet.</p>
+          <p class="second">There are no dates here. The <a href="changes.html">change log</a> has every build so far.</p>
         </div>
       </div>
     </div>
 
-    <section class="wide phased" aria-labelledby="phases">
-      <h2 id="phases">The phases</h2>
-          <ol class="phases">
-        <li>
-          <span class="number">0</span>
-          <div>
-            <h3>Install and update</h3>
-            <p>Unveil installs, shows a song on a second screen and keeps itself up to date.</p>
-          </div>
-          <p class="now">In progress. Waiting for the first try on the church’s Macs.</p>
-        </li>
-        <li>
-          <span class="number">1</span>
-          <div>
-            <h3>Prove it in church</h3>
-            <p>Songs side by side with ProPresenter, the camera delay measured, and a four hour run on every screen.</p>
-          </div>
-          <p class="now">The features are built. The tests in church are still to come.</p>
-        </li>
-        <li>
-          <span class="number">2</span>
-          <div>
-            <h3>Malayalam and Hindi</h3>
-            <p>Songs and verses that read as well as the English beside them.</p>
-          </div>
-          <p class="now">Built. Waiting for readers of each language to approve them.</p>
-        </li>
-        <li>
-          <span class="number">3</span>
-          <div>
-            <h3>Everything the church uses now</h3>
-            <p>What ProPresenter does for the church today, plus a lock, a private moment for the stream and notices with an end date.</p>
-          </div>
-          <p class="now">Mostly built. Three things are missing, listed below.</p>
-        </li>
-        <li>
-          <span class="number">4</span>
-          <div>
-            <h3>The week before</h3>
-            <p>Church events, chord charts, song reports and a service prepared at home.</p>
-          </div>
-          <p class="now">Built. It passes when one real Sunday is prepared without ProPresenter.</p>
-        </li>
-        <li>
-          <span class="number">5</span>
-          <div>
-            <h3>If something fails</h3>
-            <p>A second computer that can take over in the middle of a song. A practice mode. Phones as remotes, and any browser as a screen.</p>
-          </div>
-          <p class="now">Mostly built. The YouTube player is missing, and the takeover needs two real computers.</p>
-        </li>
-        <li>
-          <span class="number">6</span>
-          <div>
-            <h3>Extras</h3>
-            <p>Recording and other things, only if the church needs them.</p>
-          </div>
-          <p class="now">Not started.</p>
-        </li>
-          </ol>
-    </section>
-
-    <section class="block pair" aria-labelledby="first">
+    <div class="tour">
+      <nav class="index" aria-label="On this page">
+        <ul>
+          <li><a href="#shipped">Shipped</a></li>
+          <li><a href="#progress">In progress</a></li>
+          <li><a href="#next">Next</a></li>
+          <li><a href="#planned">Planned</a></li>
+        </ul>
+      </nav>
       <div>
-        <h2 id="first">First</h2>
-        <p class="second">These need a person, a room and real equipment.</p>
-      </div>
-        <dl class="facts broad">
-          <div><dt>Open it on the church’s Macs</dt><dd>Then a song on the projector, sharp from the back row.</dd></div>
+      <section class="job guide" id="shipped" tabindex="-1" aria-labelledby="shipped-title">
+        <h2 id="shipped-title">Shipped</h2>
+        <p class="lede">In build 19, the newest test build. Nothing here has been used in a service yet.</p>
+        <dl class="facts broad first">
+          <div><dt><a href="features.html#songs">Songs</a></dt><dd>Folders, search by any words, several languages, and a background for each part.</dd></div>
+          <div><dt><a href="features.html#bible">Bible</a></dt><dd>Five Bibles, several on one slide, and voice lookup.</dd></div>
+          <div><dt><a href="features.html#screens">Screens</a></dt><dd>Looks, themes, macros, timers, messages and props.</dd></div>
+          <div><dt><a href="features.html#stream">Stream</a></dt><dd>Its own words over the camera, in ready made styles.</dd></div>
+          <div><dt><a href="features.html#stage">Stage and band</a></dt><dd>The next words, notes, the time, and chords on a phone.</dd></div>
+          <div><dt><a href="features.html#media">Media and camera</a></dt><dd>Video behind the words, camera, music and even sound.</dd></div>
+          <div><dt><a href="features.html#ready">Before the service</a></dt><dd>Import from ProPresenter, templates, a full run-through and sign off.</dd></div>
+          <div><dt><a href="features.html#safe">During the service</a></dt><dd>A lock, an emergency message, a phone remote and a spare computer.</dd></div>
+          <div><dt><a href="features.html#after">After the service</a></dt><dd>A report, a sermon sheet and the services of the past.</dd></div>
+          <div><dt><a href="features.html#learn">Learning it</a></dt><dd>A trainer and a practice mode.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="progress" tabindex="-1" aria-labelledby="progress-title">
+        <h2 id="progress-title">In progress</h2>
+        <p class="lede">For the next build.</p>
+        <dl class="facts broad first">
+          <div><dt>Stream Deck</dt><dd>Buttons through Bitfocus Companion, with the looks, macros and timers of the church.</dd></div>
+          <div><dt>MIDI out</dt><dd>Unveil tells other equipment what is happening.</dd></div>
+          <div><dt>Light cues</dt><dd>A button or a slide calls a cue in Lightkey.</dd></div>
+          <div><dt>Conditions on actions</dt><dd>“Only if the camera is on.”</dd></div>
+          <div><dt>Scheduled starts</dt><dd>A countdown that begins at a set time.</dd></div>
+          <div><dt>First try on a Mac</dt><dd>Open it on the church’s Macs, bring the songs across and show one on a second screen.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="next" tabindex="-1" aria-labelledby="next-title">
+        <h2 id="next-title">Next</h2>
+        <p class="lede">These need a person, a room and real equipment. Version 0.1.0 follows once the app installs, shows a song and updates itself in church.</p>
+        <dl class="facts broad first">
+          <div><dt>The projector</dt><dd>A song that is sharp from the back row.</dd></div>
           <div><dt>The camera</dt><dd>Measure the delay between the stage and the screen.</dd></div>
           <div><dt>The stream</dt><dd>The words over the camera, all the way to the video.</dd></div>
           <div><dt>Four hours</dt><dd>Every screen running, as long as the longest Sunday.</dd></div>
           <div><dt>Readers</dt><dd>People who read Malayalam and Hindi check the songs and verses.</dd></div>
           <div><dt>Two volunteers</dt><dd>They try it before the look is final.</dd></div>
-        </dl>
-    </section>
-
-    <section class="block pair" aria-labelledby="missing">
-      <div>
-        <h2 id="missing">Still to build</h2>
-        <p class="second">The gaps in the phases above.</p>
-      </div>
-        <dl class="facts broad">
-          <div><dt>MIDI out</dt><dd>Unveil tells other equipment what is happening.</dd></div>
-          <div><dt>Conditions on actions</dt><dd>“Only if the camera is on.”</dd></div>
-          <div><dt>Scheduled starts</dt><dd>A countdown that begins at a set time.</dd></div>
-          <div><dt>YouTube player</dt><dd>In its own window, so that a slow connection cannot affect another screen.</dd></div>
           <div><dt>Signed updates</dt><dd>The app fetches a new version by itself, never close to a service.</dd></div>
-          <div><dt>Guides with pictures</dt><dd>More of the guide from the app, on this site.</dd></div>
         </dl>
-    </section>
+      </section>
 
-    <section class="block pair" aria-labelledby="later">
-      <div>
-        <h2 id="later">Later</h2>
-        <p class="second">Agreed, but not now.</p>
-      </div>
-        <dl class="facts broad">
+      <section class="job guide" id="planned" tabindex="-1" aria-labelledby="planned-title">
+        <h2 id="planned-title">Planned</h2>
+        <p class="lede">Agreed, with no date.</p>
+        <dl class="facts broad first">
+          <div><dt>YouTube player</dt><dd>In its own window, so that a slow connection cannot affect another screen.</dd></div>
+          <div><dt>Guides with pictures</dt><dd>More of the guide from the app, on this site.</dd></div>
           <div><dt>Control of the video mixer</dt><dd>Change the camera from Unveil. On hold.</dd></div>
           <div><dt>Birthdays and anniversaries</dt><dd>Only with consent, and after the church has agreed the privacy rules.</dd></div>
-          <div><dt>Lights</dt><dd>Call a lighting scene from a slide.</dd></div>
+          <div><dt>Recording</dt><dd>Only if the church needs it.</dd></div>
         </dl>
-    </section>
+      </section>
+      </div>
+    </div>
+    <script>
+      // Marks the part that is on screen, in the list and for screen readers.
+      const links = [...document.querySelectorAll('.index a')], strip = document.querySelector('.index');
+      const mark = (id) => links.forEach((link) => {
+        const here = link.hash === '#' + id;
+        if (here === link.hasAttribute('aria-current')) return;
+        if (!here) return link.removeAttribute('aria-current');
+        link.setAttribute('aria-current', 'true');
+        if (strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: link.offsetLeft - 20 });
+      });
+      const seen = new IntersectionObserver((parts) => parts.forEach((part) => part.isIntersecting && mark(part.target.id)), { rootMargin: '-35% 0px -64% 0px' });
+      document.querySelectorAll('.job').forEach((part) => seen.observe(part));
+    </script>
   </main>
   <footer>
     <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>
+    <p><a href="changes.html">What changed</a> <a href="about.html">About and credits</a></p>
     <p>Free software under GPL 3.</p>
   </footer>
 </body>

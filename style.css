@@ -159,6 +159,8 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .facts.broad > div { grid-template-columns: minmax(0, 13em) minmax(0, 1fr); }
 .facts dt { font-weight: 600; }
 .facts.broad dd { color: var(--second); }
+dl.first { margin-top: 32px; }
+.kind { margin: 40px 0 12px; font-size: 1.125rem; font-weight: 600; color: var(--second); }
 .after { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 0 32px; }
 
 /* Inner pages */
@@ -212,13 +214,7 @@ figcaption b { color: var(--text); font-weight: 600; }
 .night { --page: var(--ink); --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); margin-right: calc(var(--edge) * -1); padding: clamp(32px, 4.5vw, 72px) var(--edge) clamp(40px, 5vw, 80px) clamp(24px, 4vw, 64px); background: var(--page); color: var(--text); }
 @media (prefers-color-scheme: dark) { .night { --page: var(--navy); } }
 
-.phased { padding: clamp(48px, 6vw, 96px) var(--edge) 0; }
-.phases { margin-top: 32px; border-bottom: 1px solid var(--line); }
-.phases > li { display: grid; grid-template-columns: 2.5em minmax(0, 5fr) minmax(0, 4fr); gap: 4px var(--gap); padding: 26px 0; border-top: 1px solid var(--line); }
-.phases .number { font-size: 2.5rem; font-weight: 600; line-height: 0.95; }
-.phases h3 { font-size: 1.375rem; font-weight: 600; }
-.phases p { margin-top: 4px; }
-.phases .now { margin-top: 0; color: var(--second); }
+
 .note > * + *, .pair h2 + .second { margin-top: 12px; }
 
 table { width: 100%; border-collapse: collapse; text-align: left; }
@@ -229,6 +225,7 @@ tbody th[scope="row"] { width: 45%; font-weight: 500; }
 tbody th[scope="rowgroup"] { padding-top: 56px; padding-bottom: 16px; border-top: 0; font-size: 1.75rem; line-height: 1.1; font-weight: 600; }
 tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 
+footer a + a { margin-left: 24px; }
 footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 48px; font-size: 1rem; color: var(--second); }
 
 @media (min-width: 1793px) {
@@ -262,10 +259,9 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .job h2 { font-size: 2.25rem; }
   .facts.broad > div, .press, .sunday, .tongues { grid-template-columns: minmax(0, 1fr); }
   .press figure:first-child { grid-row: auto; }
-  .phases > li { grid-template-columns: 2em minmax(0, 1fr); }
-  .phases .now { grid-column: 2; }
   .rail nav { width: 100%; }
-  .rail ul { gap: 0 10px; justify-content: space-between; font-size: 1.0625rem; }
+  .rail ul { gap: 0 8px; justify-content: space-between; font-size: 1.0625rem; }
+  .rail .wide-only { display: none; } /* About is in the footer too */
   .opening { --veil: 118vw; display: block; background: var(--page); }
   .opening .words { min-height: 92vw; padding-bottom: 24px; }
   .opening .aside { padding: 28px 0 0; }
@@ -274,5 +270,6 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   th, td { padding-right: 16px; }
   footer { display: block; }
   footer p + p { margin-top: 12px; }
+  footer a { display: inline-block; padding: 6px 0; }
 }
 @media print { .veil { display: none; } .title h1, .opening .words, .opening .line { color: #000; } }

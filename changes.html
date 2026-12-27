@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What changed · Unveil</title>
+  <meta name="description" content="What was added, changed and fixed in each test build of Unveil.">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/touch-icon.png">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="rail">
+    <a href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/unveil-logo-small-white.svg">
+        <img src="images/unveil-logo-small-navy.svg" width="133" height="28" alt="Unveil, home page">
+      </picture>
+    </a>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="tested.html">Tested</a></li>
+        <li><a href="changes.html" aria-current="page">Changes</a></li>
+        <li class="wide-only"><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="title">
+      <svg class="veil" viewBox="0 0 160 160" aria-hidden="true"><path d="M0 0H160C160 96 104 152 0 160Z"/></svg>
+      <div class="pair">
+        <h1>What changed</h1>
+        <div class="about">
+          <p class="lede">The test builds so far, newest first.</p>
+          <p>There is no release yet. The first one will be version 0.1.0. Until then a build has a number, and only the church tries it. A build with a fault that was replaced the same day is not listed.</p>
+          <p class="second">Everything up to build 19 is covered by automatic tests. <a href="tested.html">What has been tested</a> says what that leaves open.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour">
+      <nav class="index" aria-label="On this page">
+        <ul>
+          <li><a href="#next">Next build</a></li>
+          <li><a href="#build-19">Build 19</a></li>
+          <li><a href="#build-18">Builds 17 and 18</a></li>
+          <li><a href="#build-16">Build 16</a></li>
+          <li><a href="#build-14">Build 14</a></li>
+        </ul>
+      </nav>
+      <div>
+      <section class="job guide" id="next" tabindex="-1" aria-labelledby="next-title">
+        <h2 id="next-title">Next build</h2>
+        <p class="lede">Being built and tested now.</p>
+        <h3 class="kind">Added</h3>
+        <dl class="facts broad">
+          <div><dt>Stream Deck</dt><dd>Buttons through Bitfocus Companion, with the looks, macros and timers of the church.</dd></div>
+          <div><dt>MIDI out</dt><dd>Unveil tells other equipment what is happening.</dd></div>
+          <div><dt>Light cues</dt><dd>A button or a slide calls a cue in Lightkey.</dd></div>
+          <div><dt>Conditions</dt><dd>An action runs only when something is true, such as a camera being on.</dd></div>
+          <div><dt>Scheduled starts</dt><dd>A card starts at its time, once the operator has armed it.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="build-19" tabindex="-1" aria-labelledby="build-19-title">
+        <h2 id="build-19-title">Build 19</h2>
+        <p class="lede">27 December 2026</p>
+        <h3 class="kind">Added</h3>
+        <dl class="facts broad">
+          <div><dt>Chords on a phone</dt><dd>A musician’s page follows the song, with its own key, capo and text size.</dd></div>
+          <div><dt>Even sound</dt><dd>Videos play at a similar loudness. Off until someone turns it on.</dd></div>
+          <div><dt>English letters</dt><dd>Malayalam and Hindi lines for people who sing them but do not read them.</dd></div>
+        </dl>
+        <h3 class="kind">Changed</h3>
+        <dl class="facts broad">
+          <div><dt>Spelling</dt><dd>UK English in the whole app and its guide.</dd></div>
+          <div><dt>Import from ProPresenter</dt><dd>It also accepts the Libraries folder, or one library in it.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="build-18" tabindex="-1" aria-labelledby="build-18-title">
+        <h2 id="build-18-title">Builds 17 and 18</h2>
+        <p class="lede">27 December 2026</p>
+        <h3 class="kind">Added</h3>
+        <dl class="facts broad">
+          <div><dt>Backgrounds between slides</dt><dd>Drag a video before the chorus and only the chorus uses it. Or select a group of slides and choose one for all of them.</dd></div>
+          <div><dt>Song folders</dt><dd>English and Malayalam songs stay apart, also after the import.</dd></div>
+          <div><dt>A place for each language</dt><dd>A theme has a text box for each one.</dd></div>
+          <div><dt>A background for verses</dt><dd>A Bible verse shows its own, also from voice lookup.</dd></div>
+          <div><dt>Announcements</dt><dd>Two buttons choose the room only, or the stream too.</dd></div>
+          <div><dt>Follow the singing</dt><dd>Marks the slide that is being sung. The operator still presses.</dd></div>
+          <div><dt>Sign off</dt><dd>The pastor checks the slides on a phone.</dd></div>
+          <div><dt>Files from phones</dt><dd>A late file arrives without a memory stick.</dd></div>
+          <div><dt>Church events</dt><dd>From the public ChurchSuite feed, read only.</dd></div>
+          <div><dt>Trainer</dt><dd>Nine practice tasks for a new volunteer.</dd></div>
+          <div><dt>Assistants</dt><dd>A program that understands plain language can prepare a draft. It cannot touch the screens.</dd></div>
+        </dl>
+        <h3 class="kind">Fixed</h3>
+        <dl class="facts broad">
+          <div><dt>Imported songs</dt><dd>All of them are found in Songs, whatever their library was called.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="build-16" tabindex="-1" aria-labelledby="build-16-title">
+        <h2 id="build-16-title">Build 16</h2>
+        <p class="lede">27 December 2026</p>
+        <h3 class="kind">Added</h3>
+        <dl class="facts broad">
+          <div><dt>Themes and looks</dt><dd>A theme is how a slide looks. A look gives each screen its theme.</dd></div>
+          <div><dt>A stream of its own</dt><dd>The words lie over the camera, in a style the church chooses.</dd></div>
+          <div><dt>Safety</dt><dd>A lock for the screens, a private moment for the stream and an emergency message for the room.</dd></div>
+          <div><dt>Songs</dt><dd>Find a song by any of its words, jump to a line, type on the slide and print.</dd></div>
+          <div><dt>Planning</dt><dd>Templates, a pasted song list and a full run-through before the service.</dd></div>
+          <div><dt>Phones and browsers</dt><dd>A phone changes slides. A television shows a screen in its browser.</dd></div>
+          <div><dt>A spare computer</dt><dd>It follows the first one and can take over.</dd></div>
+          <div><dt>After the service</dt><dd>A report of how long each part took.</dd></div>
+          <div><dt>Screens</dt><dd>Placeholders for a screen that is not connected yet, and DeckLink cards.</dd></div>
+          <div><dt>NDI</dt><dd>Comes with the Mac app.</dd></div>
+          <div><dt>For volunteers</dt><dd>A simple view, a practice mode and the keys of ProPresenter.</dd></div>
+        </dl>
+        <h3 class="kind">Fixed</h3>
+        <dl class="facts broad">
+          <div><dt>Video behind the words</dt><dd>It stays when the next slide shows.</dd></div>
+          <div><dt>Windows</dt><dd>Setup saves, voice lookup is many times faster, and screens with display scaling are sharp.</dd></div>
+          <div><dt>Psalms</dt><dd>The first verse no longer starts with the title of the psalm.</dd></div>
+        </dl>
+      </section>
+
+      <section class="job guide" id="build-14" tabindex="-1" aria-labelledby="build-14-title">
+        <h2 id="build-14-title">Build 14</h2>
+        <p class="lede">26 December 2026</p>
+        <h3 class="kind">Added</h3>
+        <dl class="facts broad">
+          <div><dt>The Live screen</dt><dd>Songs and Bibles on the left, slides in the middle, media below and the layers on the right.</dd></div>
+          <div><dt>Bibles</dt><dd>Five are built in. Several can share a slide.</dd></div>
+          <div><dt>Voice lookup</dt><dd>Hears a Bible reference and offers the verse.</dd></div>
+          <div><dt>Malayalam and Hindi</dt><dd>Songs and verses, with fonts in the app.</dd></div>
+          <div><dt>From ProPresenter</dt><dd>Songs, playlists, themes, macros, timers and stage layouts.</dd></div>
+          <div><dt>Other song files</dt><dd>SongSelect lyrics and Markdown, with each mistake named by line.</dd></div>
+          <div><dt>Macros, timers, messages and props</dt><dd>Each on its own button.</dd></div>
+          <div><dt>Quick edit</dt><dd>Correct a word beside the slide during the song.</dd></div>
+          <div><dt>Song credits</dt><dd>One card at the end of the service.</dd></div>
+          <div><dt>Light and dark</dt><dd>The app follows the computer, or the colours you choose.</dd></div>
+        </dl>
+        <h3 class="kind">Fixed</h3>
+        <dl class="facts broad">
+          <div><dt>Opening on a Mac</dt><dd>Build 13 closed at once. Every build is now opened once before it counts as finished.</dd></div>
+          <div><dt>Cameras</dt><dd>A camera that is unplugged counts as lost at once, and returns by itself.</dd></div>
+        </dl>
+      </section>
+      </div>
+    </div>
+    <script>
+      // Marks the part that is on screen, in the list and for screen readers.
+      const links = [...document.querySelectorAll('.index a')], strip = document.querySelector('.index');
+      const mark = (id) => links.forEach((link) => {
+        const here = link.hash === '#' + id;
+        if (here === link.hasAttribute('aria-current')) return;
+        if (!here) return link.removeAttribute('aria-current');
+        link.setAttribute('aria-current', 'true');
+        if (strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: link.offsetLeft - 20 });
+      });
+      const seen = new IntersectionObserver((parts) => parts.forEach((part) => part.isIntersecting && mark(part.target.id)), { rootMargin: '-35% 0px -64% 0px' });
+      document.querySelectorAll('.job').forEach((part) => seen.observe(part));
+    </script>
+  </main>
+  <footer>
+    <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>
+    <p><a href="changes.html">What changed</a> <a href="about.html">About and credits</a></p>
+    <p>Free software under GPL 3.</p>
+  </footer>
+</body>
+</html>
