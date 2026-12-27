@@ -38,12 +38,13 @@
       <div class="pair">
         <h1>What it does, job by job</h1>
         <div class="about">
-          <p class="lede">90 features, all in the app today.</p>
+          <p class="lede">92 features, all in the app today</p>
           <p>Each one is covered by automatic tests. None has been used in a service yet. <a href="tested.html">What has been tested</a> says what that means, and the <a href="roadmap.html">roadmap</a> has what is still missing.</p>
           <form class="since" hidden>
             <label for="since">Show</label>
             <select id="since">
-              <option value="">All 90 features</option>
+              <option value="">All 92 features</option>
+              <option value="6">New in 0.1.0-beta.6 (2)</option>
               <option value="5">New in 0.1.0-beta.5 (5)</option>
               <option value="4">New in 0.1.0-beta.4 (3)</option>
               <option value="3">New in 0.1.0-beta.3 (10)</option>
@@ -74,7 +75,7 @@
       <div>
       <section class="job" id="songs" tabindex="-1" aria-labelledby="songs-title">
         <h2 id="songs-title">Songs</h2>
-        <p class="lede">Every song the church sings, in one library.</p>
+        <p class="lede">Every song the church sings, in one library</p>
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/slides-dark.webp">
@@ -152,8 +153,11 @@
         <h2 id="bible-title">Bible</h2>
         <p class="lede">Type the reference in English. Unveil finds the same verse in every language.</p>
         <figure class="shot">
-        <img src="images/stream-two.webp" width="1280" height="720" loading="lazy" alt="Psalm 23:1 in English and in Malayalam, side by side in a bar low on a camera picture of an open Bible.">
-        <figcaption>Two languages on the stream.</figcaption>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/bible-dark.webp">
+          <img src="images/bible-light.webp" width="1152" height="680" loading="lazy" alt="The Bible page at John 3. Each verse is a slide. Verse 17 is marked Live and its second half is marked Next.">
+        </picture>
+        <figcaption>The Bible page. One press shows a verse, and Space shows the next one</figcaption>
       </figure>
           <ul class="lead">
             <li data-beta="1">
@@ -170,6 +174,14 @@
             </li>
           </ul>
           <ul class="rest">
+            <li data-beta="6">
+              <h3>A page for the Bible</h3>
+              <p>Choose a book and a chapter, and each verse has its own slide. It works without a service too.</p>
+            </li>
+            <li data-beta="6">
+              <h3>How clearly it was heard</h3>
+              <p>One to three checks on each heard verse. Choose how many a verse needs to go up by itself.</p>
+            </li>
             <li data-beta="1">
               <h3>Five Bibles included</h3>
               <p>King James and Berean Standard in English, two in Malayalam and one in Hindi.</p>
@@ -191,18 +203,12 @@
 
       <section class="job" id="screens" tabindex="-1" aria-labelledby="screens-title">
         <h2 id="screens-title">Screens</h2>
-        <p class="lede">One person runs them all from the same window.</p>
-        <figure class="shot">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="images/live-dark.webp">
-          <img src="images/live-light.webp" width="1920" height="1080" loading="lazy" alt="The Live screen: libraries and the service on the left, the slides in the middle, the screens on the right and the media at the bottom.">
-        </picture>
-      </figure>
+        <p class="lede">One person runs them all from the same window</p>
           <div class="beside">
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/screens-dark.webp">
-          <img src="images/screens-light.webp" width="479" height="625" loading="lazy" alt="Small pictures of three screens: Audience, Broadcast and Stage. Below them is a clear button for each layer.">
+          <img src="images/screens-light.webp" width="479" height="490" loading="lazy" alt="Small pictures of three screens: Audience, Broadcast and Stage. Beside them is a clear button for each layer.">
         </picture>
       </figure>
           <ul class="lead">
@@ -212,7 +218,7 @@
             </li>
             <li data-beta="1">
               <h3>Clear one layer</h3>
-              <p>Words, media, camera, props, messages and sound each have a clear button. Undo brings them back.</p>
+              <p>Words, media, camera, props, messages, announcements and sound each have a button beside the main picture. It is lit while that layer is on. Undo brings it back.</p>
             </li>
             <li data-beta="5">
               <h3>MIDI out</h3>
@@ -273,11 +279,11 @@
         <div class="duo">
       <figure class="">
         <img src="images/stream-beside.webp" width="1280" height="720" loading="lazy" alt="Psalm 23:1 in English and Malayalam on dark blue, beside a smaller camera picture of an open Bible.">
-        <figcaption>A verse beside the camera.</figcaption>
+        <figcaption>A verse beside the camera</figcaption>
       </figure>
       <figure class="">
         <img src="images/stream-slanted.webp" width="1280" height="720" loading="lazy" alt="A verse of Amazing Grace with Hindi below each line, on slanted dark bars low on a camera picture of a band.">
-        <figcaption>A song on slanted bars.</figcaption>
+        <figcaption>A song on slanted bars</figcaption>
       </figure>
     </div>
           <ul class="lead">
@@ -320,12 +326,12 @@
 
       <section class="job" id="stage" tabindex="-1" aria-labelledby="stage-title">
         <h2 id="stage-title">Stage and band</h2>
-        <p class="lede">Different words for the people who sing, speak and play.</p>
+        <p class="lede">Different words for the people who sing, speak and play</p>
         
           <div class="beside">
         <figure class="shot phone">
         <img src="images/chords-light.webp" width="560" height="1212" loading="lazy" alt="A phone with the words and chords of Amazing Grace. The verse that is being sung is marked.">
-        <figcaption>The chord page on a phone.</figcaption>
+        <figcaption>The chord page on a phone</figcaption>
       </figure>
           <ul class="lead">
             <li data-beta="1">
@@ -360,7 +366,7 @@
 
       <section class="job" id="media" tabindex="-1" aria-labelledby="media-title">
         <h2 id="media-title">Media and camera</h2>
-        <p class="lede">Everything in one row below the slides.</p>
+        <p class="lede">Everything in one row below the slides</p>
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/media-dark.webp">
@@ -407,7 +413,7 @@
 
       <section class="job" id="ready" tabindex="-1" aria-labelledby="ready-title">
         <h2 id="ready-title">Before the service</h2>
-        <p class="lede">Prepare in the week, check on the day.</p>
+        <p class="lede">Prepare in the week, check on the day</p>
         
           <ul class="lead">
             <li data-beta="2">
@@ -469,13 +475,13 @@
 
       <section class="job" id="safe" tabindex="-1" aria-labelledby="safe-title">
         <h2 id="safe-title">During the service</h2>
-        <p class="lede">For somebody new at the desk, and for the day something breaks.</p>
+        <p class="lede">For somebody new at the desk, and for the day something breaks</p>
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/simple-dark.webp">
           <img src="images/simple-light.webp" width="1920" height="1032" loading="lazy" alt="The simple view: the order of service, the slides, the screens and the clear buttons, without the other tools.">
         </picture>
-        <figcaption>The simple view, for a new volunteer.</figcaption>
+        <figcaption>The simple view, for a new volunteer</figcaption>
       </figure>
           <div class="beside">
         <figure class="shot phone">
@@ -483,7 +489,7 @@
           <source media="(prefers-color-scheme: dark)" srcset="images/remote-dark.webp">
           <img src="images/remote-light.webp" width="560" height="1120" loading="lazy" alt="A phone with the slides of Amazing Grace, one marked Live, and buttons for Previous, Next and Clear words.">
         </picture>
-        <figcaption>The phone remote.</figcaption>
+        <figcaption>The phone remote</figcaption>
       </figure>
           <ul class="lead">
             <li data-beta="2">
@@ -542,13 +548,13 @@
 
       <section class="job" id="after" tabindex="-1" aria-labelledby="after-title">
         <h2 id="after-title">After the service</h2>
-        <p class="lede">A record that writes itself.</p>
+        <p class="lede">A record that writes itself</p>
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/report-dark.webp">
           <img src="images/report-light.webp" width="900" height="490" loading="lazy" alt="A service report: start and end, and the planned and real length of worship and message.">
         </picture>
-        <figcaption>A service report, with sample times.</figcaption>
+        <figcaption>A service report, with sample times</figcaption>
       </figure>
           <ul class="lead">
             <li data-beta="2">
@@ -574,13 +580,13 @@
 
       <section class="job" id="learn" tabindex="-1" aria-labelledby="learn-title">
         <h2 id="learn-title">Learning it</h2>
-        <p class="lede">Nobody should learn on a Sunday morning.</p>
+        <p class="lede">Nobody should learn on a Sunday morning</p>
         <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/trainer-dark.webp">
           <img src="images/trainer-light.webp" width="1366" height="640" loading="lazy" alt="The trainer. A bar at the top says: The band begins to play. Show the first slide of the first song.">
         </picture>
-        <figcaption>The trainer gives a task and waits.</figcaption>
+        <figcaption>The trainer gives a task and waits</figcaption>
       </figure>
           <ul class="lead">
             <li data-beta="3">
@@ -630,7 +636,7 @@
         form.querySelector('p').textContent = beta ? `${found} features came with 0.1.0-beta.${beta}.` : '';
         history.replaceState(null, '', beta ? `?version=0.1.0-beta.${beta}` : location.pathname + location.hash);
       };
-      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-5])$/);
+      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-6])$/);
       form.hidden = false;
       since.addEventListener('change', show);
       since.value = asked ? asked[1] : '';
