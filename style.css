@@ -147,8 +147,11 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .lit h2 { font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem); line-height: 1.05; letter-spacing: -0.015em; }
 .lit .press { margin: 48px 0 24px; }
 
-.press { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; margin: 40px 0 20px; }
+/* The large picture ends level with the second small one. Between the small ones are a caption (36px) and a gap (24px),
+   and pictures are 16:9, so the large one is two small ones and 60px * 16 / 9 wide. */
+.press { display: grid; grid-template-columns: minmax(0, 1fr) calc((100% - 24px - 60px * 16 / 9) / 3); gap: 24px; align-items: start; margin: 40px 0 20px; }
 .press figure:first-child { grid-row: span 2; }
+.press figcaption { line-height: 24px; }
 
 .sunday { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--gap); margin-top: 40px; }
 .sunday li { padding: 20px 0 32px; border-top: 1px solid var(--line); }
@@ -290,6 +293,8 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .night { margin-right: 0; padding-right: clamp(24px, 4vw, 64px); }
 }
 @media (max-width: 1080px) {
+  .press { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .press figure:first-child { grid-row: auto; grid-column: span 2; }
   .opening { grid-template-columns: minmax(0, 1fr); }
   .opening .aside { grid-area: auto; padding: 24px 0 0; }
   .sunday { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -319,7 +324,7 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .beside { grid-template-columns: minmax(0, 1fr); }
   .job h2 { font-size: 2.25rem; }
   .facts.broad > div, .press, .sunday, .tongues { grid-template-columns: minmax(0, 1fr); }
-  .press figure:first-child { grid-row: auto; }
+  .press figure:first-child { grid-column: auto; }
   .rail nav { width: 100%; }
   .rest { columns: 1; }
   /* Each row of a table becomes a line with its result below it. */
