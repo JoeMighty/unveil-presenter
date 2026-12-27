@@ -225,6 +225,39 @@ tbody th[scope="row"] { width: 45%; font-weight: 500; }
 tbody th[scope="rowgroup"] { padding-top: 56px; padding-bottom: 16px; border-top: 0; font-size: 1.75rem; line-height: 1.1; font-weight: 600; }
 tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 
+/* Roadmap. The line under each group says how real it is: whole, half, thin, dashed. */
+.about .route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 12px; margin-top: 44px; font-size: 1rem; color: var(--second); }
+.route li { padding-top: 12px; border-top: 8px solid var(--link); }
+.route li:nth-child(2) { border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
+.route li:nth-child(3) { padding-top: 18px; border-top-width: 2px; }
+.route li:nth-child(4) { padding-top: 18px; border-top: 2px dashed var(--second); }
+.route a { display: block; padding: 4px 0; font-size: 1.25rem; font-weight: 600; }
+.shipped { --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); position: relative; overflow: clip; margin-top: clamp(48px, 6vw, 96px); background: var(--navy); color: var(--text); }
+.shipped > div { position: relative; z-index: 1; width: 58%; padding: clamp(48px, 6vw, 96px) 0 clamp(48px, 6vw, 96px) var(--edge); }
+.shipped h2, .doing h2, #next h2, .planned h2 { font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem); line-height: 1.05; letter-spacing: -0.015em; }
+.shipped .lede, .doing .lede, #next .lede, .planned .lede { margin-top: 12px; color: var(--second); }
+.shipped ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 48px; margin-top: 48px; }
+.shipped h3 { font-size: 1.625rem; font-weight: 600; line-height: 1.15; }
+.shipped li p { margin-top: 4px; color: var(--second); font-size: 1rem; }
+.shipped img { position: absolute; top: clamp(48px, 6vw, 96px); left: 63%; width: auto; max-width: none; height: calc(100% - 2 * clamp(48px, 6vw, 96px)); border: 1px solid var(--fold); }
+.doing ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); gap: 32px 40px; margin-top: 48px; }
+.doing li { padding-top: 18px; border-top: 8px solid; border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
+.doing h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
+.doing li p, .planned li p { margin-top: 6px; color: var(--second); font-size: 1rem; }
+.versions { margin-top: 40px; }
+.versions li { position: relative; display: grid; grid-template-columns: 4.2em minmax(0, 1fr); gap: 0 24px; align-items: baseline; padding: 0 0 44px 44px; }
+.versions li::before { content: ""; position: absolute; left: 0; top: 14px; width: 16px; height: 16px; border: 2px solid var(--link); border-radius: 50%; background: var(--page); }
+.versions li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 30px; bottom: -14px; width: 2px; background: var(--line); }
+.versions b { grid-column: 1; font-weight: 600; font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.01em; }
+.versions li { grid-template-columns: clamp(5em, 13vw, 12em) minmax(0, 1fr); }
+.versions h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.versions p { margin-top: 4px; color: var(--second); }
+.versions li:last-child { padding-bottom: 0; }
+.versions li:last-child::before { border-color: var(--gold); background: var(--gold); }
+.versions li:last-child b { font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4.75rem); line-height: 0.9; }
+.planned ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); gap: 32px 40px; margin-top: 48px; }
+.planned li { padding-top: 16px; border-top: 2px dashed var(--line); }
+.planned h3 { font-size: 1.125rem; font-weight: 600; }
 footer a + a { margin-left: 24px; }
 footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 48px; font-size: 1rem; color: var(--second); }
 
@@ -244,6 +277,8 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .night { margin-left: calc(var(--edge) * -1); padding-left: var(--edge); }
 }
 @media (max-width: 860px) {
+  .shipped > div { width: auto; padding-right: var(--edge); padding-bottom: 32px; }
+  .shipped img { position: static; width: calc(100% - var(--edge)); height: auto; margin: 0 0 0 var(--edge); border-right: 0; }
   .pair { grid-template-columns: minmax(0, 1fr); }
   .title .pair { gap: 0; }
   .title { --veil: min(80vw, 380px); }
@@ -252,6 +287,11 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .title .about { padding-top: 28px; }
 }
 @media (max-width: 700px) {
+  .about .route { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  .shipped ul, .versions li { grid-template-columns: minmax(0, 1fr); }
+  .versions li { padding-left: 36px; }
+  .versions li::before { top: 8px; }
+  .versions li:not(:last-child)::after { top: 24px; bottom: -8px; }
   /* The logo scrolls away and the pages stay. */
   :root { --rail: 58px; }
   .rail { top: -64px; }
