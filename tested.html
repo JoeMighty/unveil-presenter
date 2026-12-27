@@ -24,6 +24,7 @@
     <nav aria-label="Pages">
       <ul>
         <li><a href="features.html">Features</a></li>
+        <li><a href="guides.html">Guides</a></li>
         <li><a href="roadmap.html">Roadmap</a></li>
         <li><a href="tested.html" aria-current="page">Tested</a></li>
         <li><a href="about.html">About</a></li>
@@ -36,27 +37,34 @@
       <div class="pair">
         <h1>What has been tested</h1>
         <div class="about">
-          <p class="lede">Build 13 closed as soon as it opened on macOS 14. Build 14 is waiting for its first try on the church’s Macs.</p>
+          <p class="lede">Automatic tests pass. The church’s own equipment comes next.</p>
           <p>Automatic tests find many faults, but they cannot see a projector or hear a microphone. Unveil has not been used in a service.</p>
       <table>
         <thead class="unseen"><tr><th scope="col">What</th><th scope="col">Result</th></tr></thead>
         <tbody>
-          <tr><th colspan="2" scope="rowgroup">Passed automatic tests</th></tr>
-          <tr><th scope="row">The app</th><td>1,085 tests passed on 26 December 2026</td></tr>
-          <tr><th scope="row">The engine that draws the screens</th><td>730 tests passed on 26 December 2026</td></tr>
+          <tr><th colspan="2" scope="rowgroup">Passed on 27 December 2026</th></tr>
+          <tr><th scope="row">The app</th><td>1,492 tests passed. 52 did not run, because they need another system or a real engine.</td></tr>
+          <tr><th scope="row">The engine that draws the screens</th><td>1,061 tests passed</td></tr>
+          <tr><th scope="row">The app and the engine together</th><td>211 tests passed</td></tr>
         </tbody>
         <tbody>
-          <tr><th colspan="2" scope="rowgroup">Opened by an automatic check</th></tr>
-          <tr><th scope="row">A Mac on macOS 26</th><td>The finished app opened. The check proves nothing more.</td></tr>
+          <tr><th colspan="2" scope="rowgroup">Tried on a real computer</th></tr>
+          <tr><th scope="row">A Windows PC with two monitors</th><td>An early build opened. Songs, videos and spoken Bible references worked. It also showed five faults: a crash, a setup that did not save, slow listening, soft text and a video that left with the next slide. All five have been worked on since and need a second look.</td></tr>
+          <tr><th scope="row">A Mac on macOS 26</th><td>The finished app opened in an automatic check. The check proves nothing more.</td></tr>
+          <tr><th scope="row">A Mac on macOS 14</th><td>An early build closed as soon as it opened. The cause is fixed. The new build is waiting for its first try.</td></tr>
         </tbody>
         <tbody>
-          <tr><th colspan="2" scope="rowgroup">Not yet tried on the church’s equipment</th></tr>
-          <tr><th scope="row">The church’s Macs</th><td>Build 14 is waiting for its first try</td></tr>
+          <tr><th colspan="2" scope="rowgroup">Not yet tried</th></tr>
+          <tr><th scope="row">The church’s Macs</th><td>Waiting for the first try</td></tr>
           <tr><th scope="row">Real projectors</th><td>Not yet tried</td></tr>
-          <tr><th scope="row">Video cards from DeckLink</th><td>Not yet tried</td></tr>
-          <tr><th scope="row">Video over the network with NDI</th><td>Not yet tried</td></tr>
           <tr><th scope="row">Camera delay</th><td>Not yet measured</td></tr>
-          <tr><th scope="row">Microphone for spoken Bible references</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Video over the network with NDI</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Video cards from DeckLink</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Phones, tablets and televisions</th><td>Checked in a browser on a computer, not on a real device</td></tr>
+          <tr><th scope="row">A spare computer taking over</th><td>Not yet tried on two computers</td></tr>
+          <tr><th scope="row">Following real singing</th><td>Not yet tried</td></tr>
+          <tr><th scope="row">Malayalam and Hindi</th><td>Not yet approved by readers of each language</td></tr>
+          <tr><th scope="row">Four hours without a break</th><td>Not yet tried</td></tr>
         </tbody>
       </table>
         </div>

@@ -23,19 +23,20 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-1%2C085_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,085 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-730_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="730 engine tests passed">
+  <img src="https://img.shields.io/badge/App_tests-1%2C492_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,492 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C061_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,061 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-85-18265E?style=plastic&amp;labelColor=0E1738" alt="85 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
 </p>
 
-<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a></p>
+<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/readme/live-dark.png">
-    <img src="images/readme/live-light.png" alt="The Live screen: libraries and service on the left, slides in the middle, previews and layers on the right, media at the bottom" width="960">
+    <source media="(prefers-color-scheme: dark)" srcset="images/live-dark.webp">
+    <img src="images/live-light.webp" alt="The Live screen: libraries and service on the left, slides in the middle, previews and layers on the right, media at the bottom" width="960">
   </picture>
   <br><sub>The Live screen with sample content. It follows the light or dark mode of the computer.</sub>
 </p>
@@ -44,38 +45,94 @@
 
 | | |
 | --- | --- |
-| **App tests** | 1,085 passed on 26 December 2026 |
-| **Engine tests** | 730 passed on 26 December 2026 |
+| **App tests** | 1,492 passed on 27 December 2026 |
+| **Engine tests** | 1,061 passed on 27 December 2026 |
+| **App and engine together** | 211 passed on 27 December 2026 |
+| **Features** | 85 in the app |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
-| **Languages on one slide** | English, Malayalam and Hindi together |
-| **Fonts for** | Malayalam, Hindi and six more Indian languages |
 | **Used in a service** | Not yet |
 
 Automatic tests cannot see a projector or hear a microphone. What has been tried on real equipment, and what has not, is on the [Tested](https://joemighty.github.io/unveil-presenter/tested.html) page.
 
+## What it does
+
+| Area | What it does |
+| --- | --- |
+| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, backgrounds between slides, credits at the end, chords, printing and a licence report |
+| **Bible** | Five Bibles included and more from a file. Up to six on a slide, with a place for each language |
+| **Languages** | Malayalam and Hindi with their own fonts, and in English letters for people who do not read the script |
+| **Screens** | Themes and looks, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
+| **Stream** | Its own style over the camera, names and titles, a private moment, several NDI pictures and chapters for the video |
+| **Stage and band** | Words now and next, the time, notes from the booth, chords on phones and requests from the stage |
+| **Media** | Video behind the words, a preview in the tile, loop or once, even sound, cameras, PowerPoint and PDF |
+| **Listening** | Offers a spoken Bible reference and marks the slide that is being sung. Both run on the computer and are off until turned on |
+| **Before the service** | Templates, a pasted song list, readiness, a full run-through, sign off on a phone, church events and roles |
+| **During the service** | Lock, emergency message, simple view, phone remote, spare computer and return after a power cut |
+| **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide in the app |
+| **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
+
+All 85 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+
 ## Screenshots
 
-**Screens.** Every display the computer can see, with screens prepared before they are connected.
+**One press, three pictures.** The operator shows a song once. Every screen gets the version it needs.
+
+| The room | The stream | The stage |
+| --- | --- | --- |
+| <img src="images/room.webp" alt="The words of a hymn on their background"> | <img src="images/stream.webp" alt="The same words low over a camera picture of a band"> | <img src="images/stage.webp" alt="The words now, the words next, the time and a note"> |
+
+<p align="center"><sub>Drawn by Unveil. A photo by <a href="https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-stage-cv8QlSUhiyU">Keagan Henman</a> on Unsplash stands in for the live camera.</sub></p>
+
+**Backgrounds between the slides.** A video for the verses, another for the chorus.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/readme/screens-dark.png">
-    <img src="images/readme/screens-light.png" alt="The Outputs page with a list of screens, connected displays and the settings of the audience screen" width="960">
+    <source media="(prefers-color-scheme: dark)" srcset="images/slides-dark.webp">
+    <img src="images/slides-light.webp" alt="Slides of a hymn with background tiles between them" width="960">
   </picture>
 </p>
 
-**Theme editor.** Shapes, colours, outlines and text, drawn on the picture. Being built.
+**Several languages.** The same verse in English and Malayalam, on the stream.
 
 <p align="center">
-  <img src="images/readme/theme-editor.png" alt="The theme editor with a slanted blue shape behind the words and its corners as handles" width="960">
+  <img src="images/stream-two.webp" alt="Psalm 23:1 in English and Malayalam, side by side in a bar low on a camera picture" width="960">
+</p>
+
+**Simple view.** Only what a volunteer needs during the service.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/simple-dark.webp">
+    <img src="images/simple-light.webp" alt="The simple view with the order of service, the slides, the screens and the clear buttons" width="960">
+  </picture>
+</p>
+
+**On a phone.** Chords for the band, and a remote for the operator.
+
+<p align="center">
+  <img src="images/chords-light.webp" alt="A phone with words and chords" width="260">
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/remote-dark.webp">
+    <img src="images/remote-light.webp" alt="The phone remote with slides and buttons" width="260">
+  </picture>
+</p>
+
+**Service report.** How long everything took, planned against real. The times are samples.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/report-dark.webp">
+    <img src="images/report-light.webp" alt="A service report with the planned and real length of worship and message" width="760">
+  </picture>
 </p>
 
 **Website.** The pages in this repository.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/readme/website-dark.png">
-    <img src="images/readme/website-light.png" alt="The home page of the website" width="960">
+    <source media="(prefers-color-scheme: dark)" srcset="images/readme/website-dark.webp">
+    <img src="images/readme/website-light.webp" alt="The home page of the website" width="960">
   </picture>
 </p>
 
@@ -86,11 +143,11 @@ A phase is passed only when its test on the church's own equipment passes. Featu
 | Phase | Goal | Status |
 | --- | --- | --- |
 | 0 | Installs and updates itself | **In progress:** waiting for the first try on the church's Macs |
-| 1 | Proven on the church's own equipment | Features built, tests to come |
+| 1 | Proven on the church's own equipment | Built, tests in church to come |
 | 2 | Malayalam and Hindi | Built, waiting for approval by readers of each language |
-| 3 | Everything the church uses now | **In progress** |
-| 4 | The week before a service | **In progress** |
-| 5 | A second computer, practice and remotes | Not started |
+| 3 | Everything the church uses now | Mostly built: MIDI out, conditions on actions and scheduled starts are missing |
+| 4 | The week before a service | Built, waiting for one real Sunday |
+| 5 | A second computer, practice and remotes | Mostly built: the YouTube player is missing |
 | 6 | Extras, only if needed | Not started |
 
 ---
