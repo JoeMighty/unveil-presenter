@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-1%2C603_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,603 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C118_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,118 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-92-18265E?style=plastic&amp;labelColor=0E1738" alt="92 features">
+  <img src="https://img.shields.io/badge/App_tests-1%2C795_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,795 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C231_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,231 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-107-18265E?style=plastic&amp;labelColor=0E1738" alt="107 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
@@ -45,10 +45,10 @@
 
 | | |
 | --- | --- |
-| **App tests** | 1,603 passed on 27 December 2026 |
-| **Engine tests** | 1,118 passed on 27 December 2026 |
-| **App and engine together** | 215 passed on 27 December 2026 |
-| **Features** | 92 in the app |
+| **App tests** | 1,795 passed on 28 December 2026 |
+| **Engine tests** | 1,231 passed on 28 December 2026 |
+| **App and engine together** | 222 passed on 28 December 2026 |
+| **Features** | 107 in the app |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
 
@@ -58,20 +58,20 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 
 | Area | What it does |
 | --- | --- |
-| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, backgrounds between slides, credits at the end, chords, printing and a licence report |
+| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, words beside the slides, jump letters, backgrounds between slides, credits at the end, chords, printing and a licence report |
 | **Bible** | Five Bibles included and more from a file. Up to six on a slide, with a place for each language |
 | **Languages** | Malayalam and Hindi with their own fonts, and in English letters for people who do not read the script |
-| **Screens** | Themes and looks, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
+| **Screens** | Themes and looks, the camera beside the words, names and events, 20 transitions, a screen sent elsewhere from its preview, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
 | **Stream** | Its own style over the camera, names and titles, a private moment, several NDI pictures and chapters for the video |
 | **Stage and band** | Words now and next, the time, notes from the booth, chords on phones and requests from the stage |
-| **Media** | Video behind the words, a preview in the tile, loop or once, even sound, cameras, PowerPoint and PDF |
+| **Media** | Video behind the words, a preview in the tile, loop or once, folders, drop on a slide, even sound, a camera that stays on, PowerPoint and PDF |
 | **Listening** | Offers a spoken Bible reference and marks the slide that is being sung. Both run on the computer and are off until turned on |
-| **Before the service** | Templates, a pasted song list, readiness, a full run-through, sign off on a phone, church events and roles |
+| **Before the service** | Planning by dragging, a box to ask for songs, a speaker’s message as slides, words from PowerPoint and PDF, templates, readiness, a full run-through, sign off on a phone, church events and roles |
 | **During the service** | Lock, emergency message, simple view, phone remote, spare computer and return after a power cut |
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 92 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 107 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
@@ -96,6 +96,15 @@ All 92 features are on the [Features](https://joemighty.github.io/unveil-present
 
 <p align="center">
   <img src="images/stream-slanted.webp" alt="A verse of Amazing Grace with Hindi below each line, on slanted bars over a camera picture of a band" width="960">
+</p>
+
+**A message becomes slides.** Paste the sermon from a chat. A person checks each slide before anything is added.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/message-dark.webp">
+    <img src="images/message-light.webp" alt="A chat message on the left, and its slides with titles, verses and points on the right" width="860">
+  </picture>
 </p>
 
 **Simple view.** Only what a volunteer needs during the service.
@@ -142,8 +151,8 @@ A phase is passed only when its test on the church's own equipment passes. Featu
 
 | Phase | Goal | Status |
 | --- | --- | --- |
-| 0 | Installs and updates itself | **In progress:** it opens on the church's Mac. A song on a second screen and an update are next |
-| 1 | Proven on the church's own equipment | Built. Words, songs, camera and NDI work on the church's Mac. The stage screen, the stream over the camera and four hours are to come |
+| 0 | Installs and updates itself | **In progress:** it opens on the church's Mac and shows songs on every screen. An update that installs by itself is next |
+| 1 | Proven on the church's own equipment | Built. Words, songs, camera, stage, phone remote and NDI work on the church's Mac. All screens ran together for 20 minutes. Voice in the room and four hours are to come |
 | 2 | Malayalam and Hindi | Built, waiting for approval by readers of each language |
 | 3 | Everything the church uses now | Built, waiting for the test in church |
 | 4 | The week before a service | Built, waiting for one real Sunday |

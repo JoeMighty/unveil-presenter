@@ -38,12 +38,13 @@
       <div class="pair">
         <h1>What it does, job by job</h1>
         <div class="about">
-          <p class="lede">92 features, all in the app today</p>
+          <p class="lede">107 features, all in the app today</p>
           <p>Each one is covered by automatic tests. None has been used in a service yet. <a href="tested.html">What has been tested</a> says what that means, and the <a href="roadmap.html">roadmap</a> has what is still missing.</p>
           <form class="since" hidden>
             <label for="since">Show</label>
             <select id="since">
-              <option value="">All 92 features</option>
+              <option value="">All 107 features</option>
+              <option value="7">New in 0.1.0-beta.7 (15)</option>
               <option value="6">New in 0.1.0-beta.6 (2)</option>
               <option value="5">New in 0.1.0-beta.5 (5)</option>
               <option value="4">New in 0.1.0-beta.4 (3)</option>
@@ -98,6 +99,14 @@
             </li>
           </ul>
           <ul class="rest">
+            <li data-beta="7">
+              <h3>Words beside the slides</h3>
+              <p>Read a whole slide next to its picture. Split it at a word, or join it with the next.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Jump letters</h3>
+              <p>The chorus shows its key on the slide, and any slide can have a letter of its own.</p>
+            </li>
             <li data-beta="3">
               <h3>Folders</h3>
               <p>Keep English and Malayalam songs apart. New songs go to the folder that is open.</p>
@@ -227,6 +236,22 @@
           </ul>
         </div>
           <ul class="rest">
+            <li data-beta="7">
+              <h3>Layouts for the speaker</h3>
+              <p>The camera fills one side and the verse or the point has the other. A slide title stays up while the points change.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Twenty transitions</h3>
+              <p>Each has a number and a small moving picture. Five favourites are one press away in the menu of a slide.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Send a screen somewhere else</h3>
+              <p>From NDI to a projector and back, below its preview. During a service it asks first.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Names, events and notices</h3>
+              <p>Paste a list of names and the size and columns follow. An event has a date, a title and a time.</p>
+            </li>
             <li data-beta="2">
               <h3>Make your own themes</h3>
               <p>Start blank or copy one. Shapes, slanted bars, text boxes, fonts, colours and shadows. Move a theme to another computer as one file.</p>
@@ -388,6 +413,18 @@
             </li>
           </ul>
           <ul class="rest">
+            <li data-beta="7">
+              <h3>Drop it on a slide</h3>
+              <p>A picture or video starts at that slide and lasts to the end of the part. It works for songs, readings and announcements.</p>
+            </li>
+            <li data-beta="7">
+              <h3>A camera that stays on</h3>
+              <p>Slides change over it until the operator turns it off.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Media folders</h3>
+              <p>Sort pictures and videos by dragging them.</p>
+            </li>
             <li data-beta="2">
               <h3>Loop or play once</h3>
               <p>Marked on the video itself.</p>
@@ -414,7 +451,13 @@
       <section class="job" id="ready" tabindex="-1" aria-labelledby="ready-title">
         <h2 id="ready-title">Before the service</h2>
         <p class="lede">Prepare in the week, check on the day</p>
-        
+        <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/message-dark.webp">
+          <img src="images/message-light.webp" width="1280" height="810" loading="lazy" alt="A chat message on the left and its slides on the right: a slide title, a Bible verse in English and Malayalam, and points. One verse asks which words to use.">
+        </picture>
+        <figcaption>A speaker’s message becomes slides. The person checks them before anything is added.</figcaption>
+      </figure>
           <ul class="lead">
             <li data-beta="2">
               <h3>Paste the song list</h3>
@@ -430,6 +473,22 @@
             </li>
           </ul>
           <ul class="rest">
+            <li data-beta="7">
+              <h3>Plan in the Live window</h3>
+              <p>Libraries, songs and the service side by side. Drag a song in, or press Add.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Ask for several items</h3>
+              <p>Type “add two songs” with their titles. Unveil shows what it found and what is missing before it adds anything.</p>
+            </li>
+            <li data-beta="7">
+              <h3>A message from the speaker</h3>
+              <p>Paste the sermon from a chat. Titles, verses and points become slides, and a person checks them first.</p>
+            </li>
+            <li data-beta="7">
+              <h3>Words from a file</h3>
+              <p>The pages of a PowerPoint or PDF file become slides that can be edited, in the same order.</p>
+            </li>
             <li data-beta="2">
               <h3>Start from a template</h3>
               <p>The order of a normal Sunday is already in place. Outlines for communion, baptism, weddings and funerals too.</p>
@@ -507,6 +566,14 @@
           </ul>
         </div>
           <ul class="rest">
+            <li data-beta="7">
+              <h3>A menu on every slide</h3>
+              <p>Edit, theme, macros, background and more, always in the same place.</p>
+            </li>
+            <li data-beta="7">
+              <h3>The whole service in one scroll</h3>
+              <p>Every item under the one before, with the live slide marked.</p>
+            </li>
             <li data-beta="2">
               <h3>Simple view</h3>
               <p>The order, the slides, Next and the clear buttons. The rest is one press away.</p>
@@ -636,7 +703,7 @@
         form.querySelector('p').textContent = beta ? `${found} features came with 0.1.0-beta.${beta}.` : '';
         history.replaceState(null, '', beta ? `?version=0.1.0-beta.${beta}` : location.pathname + location.hash);
       };
-      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-6])$/);
+      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-7])$/);
       form.hidden = false;
       since.addEventListener('change', show);
       since.value = asked ? asked[1] : '';
