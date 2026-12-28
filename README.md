@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
 </p>
 
-<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
+<p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/help.html">Help</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
 
 <p align="center">
   <picture>
@@ -49,6 +49,7 @@
 | **Engine tests** | 1,329 passed on 28 December 2026 |
 | **App and engine together** | 224 passed on 28 December 2026 |
 | **Features** | 112 in the app |
+| **Guides** | 25 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
 

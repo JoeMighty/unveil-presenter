@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guides: Unveil</title>
-  <meta name="description" content="Short guides to Unveil: run a service, prepare one, bring songs from ProPresenter, show a verse and set up the stream.">
+  <title>Guides · Unveil</title>
+  <meta name="description" content="Step by step guides to Unveil with pictures: run a service, prepare it, songs, Bible verses, screens, stream, camera, sound and safety.">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
@@ -25,6 +25,7 @@
       <ul>
         <li><a href="features.html">Features</a></li>
         <li><a href="guides.html" aria-current="page">Guides</a></li>
+        <li><a href="help.html">Help</a></li>
         <li><a href="roadmap.html">Roadmap</a></li>
         <li><a href="tested.html">Tested</a></li>
         <li><a href="changes.html">Changes</a></li>
@@ -38,29 +39,78 @@
       <div class="pair">
         <h1>How to use it</h1>
         <div class="about">
-          <p class="lede">Nine short guides to start with</p>
-          <p>They follow the app as it is today, so a name can still change before the first release. The app has the full guide under <b>Help</b>, and it works without the internet.</p>
+          <p class="lede">25 short guides, most with a picture</p>
+          <p>They follow beta 7. The app has the full guide under <b>Help</b>, and it works without the internet.</p>
+          <p class="second">Something is wrong? <a href="help.html">Go to Help</a>.</p>
         </div>
       </div>
     </div>
 
     <div class="tour">
-      <nav class="index" aria-label="On this page">
+      <nav class="index grouped" aria-label="On this page">
         <ul>
-          <li><a href="#service">Run a service</a></li>
-          <li><a href="#plan">Prepare a service</a></li>
-          <li><a href="#list">Prepare from a list or a message</a></li>
-          <li><a href="#propresenter">Bring songs from ProPresenter</a></li>
-          <li><a href="#song">Change the background of a song</a></li>
-          <li><a href="#verse">Show a Bible verse</a></li>
-          <li><a href="#voice">Let Unveil hear the reference</a></li>
-          <li><a href="#stream">Set up the stream</a></li>
-          <li><a href="#learn-it">Practise without an audience</a></li>
+          <li class="group"><a href="#start">Start here</a>
+            <ul>
+              <li><a href="#service">Run a service</a></li>
+              <li><a href="#layers">Turn one thing off</a></li>
+              <li><a href="#learn-it">Practise without an audience</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#prepare">Prepare a service</a>
+            <ul>
+              <li><a href="#plan">Prepare a service by hand</a></li>
+              <li><a href="#list">Add songs from a list</a></li>
+              <li><a href="#message">Make slides from the speaker’s message</a></li>
+              <li><a href="#file">Use the words of a PowerPoint or PDF</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#songs">Songs</a>
+            <ul>
+              <li><a href="#find">Find a song by its words</a></li>
+              <li><a href="#new-song">Add a new song</a></li>
+              <li><a href="#correct">Correct a word during a song</a></li>
+              <li><a href="#propresenter">Bring songs from ProPresenter</a></li>
+              <li><a href="#song">Change the background of a song</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#bible">Bible</a>
+            <ul>
+              <li><a href="#verse">Show a Bible verse</a></li>
+              <li><a href="#voice">Let Unveil hear the reference</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#screens">Screens, stream and camera</a>
+            <ul>
+              <li><a href="#move">Send a screen to another display</a></li>
+              <li><a href="#camera">Show the camera</a></li>
+              <li><a href="#stream">Set up the stream</a></li>
+              <li><a href="#obs">Send the picture to OBS</a></li>
+              <li><a href="#stage">Send a message to the stage</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#sound">Sound and video</a>
+            <ul>
+              <li><a href="#headphones">Listen before it plays</a></li>
+              <li><a href="#youtube">Show a YouTube video</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#care">Care during the service</a>
+            <ul>
+              <li><a href="#lock">Lock the screens</a></li>
+              <li><a href="#private">Keep a moment off the stream</a></li>
+              <li><a href="#emergency">Show an emergency message</a></li>
+              <li><a href="#phone">Change slides from a phone</a></li>
+            </ul>
+          </li>
         </ul>
       </nav>
       <div>
+      <div class="chapter" id="start" tabindex="-1">
+        <h2>Start here</h2>
+        <p class="lede">What a volunteer needs on the first Sunday</p>
+      </div>
       <section class="job guide" id="service" tabindex="-1" aria-labelledby="service-title">
-        <h2 id="service-title">Run a service</h2>
+        <h3 id="service-title">Run a service</h3>
         <p class="lede">The shortest way through a Sunday</p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/guide-live-dark.webp">
@@ -74,138 +124,349 @@
           <li>Press <b>F2</b> to clear the words and keep the background. <b>F1</b> clears everything, the music too.</li>
           <li>Press <b>Space</b> to bring the same slide back.</li>
         </ol>
+        <p class="second tip">On a Mac, F1 to F12 can need the Fn key.</p>
       </section>
-
+      <section class="job guide" id="layers" tabindex="-1" aria-labelledby="layers-title">
+        <h3 id="layers-title">Turn one thing off</h3>
+        <p class="lede">Words, video, camera and music each have a button</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-layers-dark.webp">
+          <img class="scene small" src="images/guide-layers-light.webp" width="768" height="960" loading="lazy" alt="The preview of the main screens with a column of buttons for words, media, camera, props, messages, announcements and sound.">
+        </picture>
+        <ol class="steps">
+          <li>Look at the column of icons beside the <b>Main screens</b> picture. A bright icon is on.</li>
+          <li>Hold the pointer on an icon to read its name and its key.</li>
+          <li>Select the icon. Only that one goes off.</li>
+          <li>To take a clear back, press <b>Ctrl+Z</b>. On a Mac, it is <b>Cmd+Z</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="learn-it" tabindex="-1" aria-labelledby="learn-it-title">
+        <h3 id="learn-it-title">Practise without an audience</h3>
+        <p class="lede">Nothing reaches the screens while you practise</p>
+        <ol class="steps">
+          <li>Select <b>More</b>, then <b>Practise with a service</b>.</li>
+          <li>Choose a service. A bar at the top says that this is a practice.</li>
+          <li>Run it as on a Sunday.</li>
+          <li>Select <b>Leave practice</b>. Everything is as it was before.</li>
+        </ol>
+        <p class="second tip"><b>Trainer</b> is there too. It gives small tasks, such as finding a verse in time.</p>
+      </section>
+      <div class="chapter" id="prepare" tabindex="-1">
+        <h2>Prepare a service</h2>
+        <p class="lede">During the week, before anybody is watching</p>
+      </div>
       <section class="job guide" id="plan" tabindex="-1" aria-labelledby="plan-title">
-        <h2 id="plan-title">Prepare a service</h2>
-        <p class="lede">By hand, with the songs on the left and the service below them</p>
+        <h3 id="plan-title">Prepare a service by hand</h3>
+        <p class="lede">With the songs on the left and the service below them</p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/guide-plan-dark.webp">
           <img class="scene" src="images/guide-plan-light.webp" width="1400" height="1189" loading="lazy" alt="The libraries at the top left, the service below them and the slides of the selected item beside them.">
         </picture>
         <ol class="steps">
           <li>In <b>Live</b>, select <b>+</b> next to the service name, then <b>New service</b>. Enter the name and the day.</li>
-          <li>Type a few words of a song in <b>Find a song</b>, and press <b>+ Add</b>. Or drag the song into the service.</li>
+          <li>Type a part of the title, or some words of the song, in <b>Find a song</b>.</li>
+          <li>Press <b>+ Add</b>, or drag the song into the service.</li>
           <li>Use the same <b>+</b> for a Bible verse, an announcement, a picture, a video or a PowerPoint file.</li>
           <li>Drag the items into order. <b>Undo</b> takes back each step.</li>
-          <li>Select each item and read its slides.</li>
           <li>Open <b>Readiness</b> at the top right and correct what it names.</li>
         </ol>
       </section>
-
       <section class="job guide" id="list" tabindex="-1" aria-labelledby="list-title">
-        <h2 id="list-title">Prepare from a list or a message</h2>
-        <p class="lede">When someone sends you the songs or the sermon</p>
+        <h3 id="list-title">Add songs from a list</h3>
+        <p class="lede">When someone sends you the songs in a chat</p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/guide-ask-dark.webp">
           <img class="scene" src="images/guide-ask-light.webp" width="1280" height="1600" loading="lazy" alt="One song found, one to choose and one missing after a request in Ask.">
         </picture>
         <ol class="steps">
-          <li>For songs, paste the list into <b>Ask</b> above the service and press Enter. Verses and headings work too.</li>
-          <li>Unveil shows what it found and which songs are missing. For a missing song, search again, find it on SongSelect, create it or leave it out.</li>
-          <li>Press Enter again to add them.</li>
-          <li>For the sermon, copy the message in the chat app. Select <b>+</b>, then <b>Paste a message</b>.</li>
-          <li>Check each slide. If the speaker’s words differ from your Bible, choose which ones to show.</li>
-          <li>Press <b>Add</b>. One <b>Undo</b> takes all of it back.</li>
+          <li>Copy the list.</li>
+          <li>In <b>Live</b>, paste it in the box <b>Ask</b>, just below the service name.</li>
+          <li>Press <b>Enter</b>. Nothing is added yet.</li>
+          <li>Look at what was found. Choose the right song where there are two.</li>
+          <li>For a missing song, select <b>Search again</b> or <b>Create a song</b>.</li>
+          <li>Press <b>Enter</b> again to add them.</li>
         </ol>
-        <p class="second tip">A connected assistant can also make a draft from what you tell it. The draft waits until a person has read and accepted it, and it lists the songs that are missing.</p>
+        <p class="second tip">You can also type a sentence, such as: add two songs: Amazing Grace and Rock of Ages.</p>
       </section>
-
+      <section class="job guide" id="message" tabindex="-1" aria-labelledby="message-title">
+        <h3 id="message-title">Make slides from the speaker’s message</h3>
+        <p class="lede">Titles, points and Bible verses, ready to check</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-message-dark.webp">
+          <img class="scene" src="images/guide-message-light.webp" width="1400" height="958" loading="lazy" alt="The message on the left and the slides that were made from it on the right.">
+        </picture>
+        <ol class="steps">
+          <li>Copy the message in the chat.</li>
+          <li>In <b>Live</b>, select <b>+</b> next to the service name, then <b>Paste a message…</b></li>
+          <li>Paste it on the left. The slides appear on the right.</li>
+          <li>Read each slide. Answer the questions that are marked.</li>
+          <li>Select the <b>Add</b> button.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="file" tabindex="-1" aria-labelledby="file-title">
+        <h3 id="file-title">Use the words of a PowerPoint or PDF</h3>
+        <p class="lede">Slides that you can edit, in the same order</p>
+        <ol class="steps">
+          <li>Add the file to the service with <b>+</b>.</li>
+          <li>Open the menu of the file and select <b>Make text slides…</b></li>
+          <li>If a page is only a picture, select <b>Read the words from the picture</b>.</li>
+          <li>Compare the words with the picture beside them. Then select <b>The words are right</b>.</li>
+          <li>Select the <b>Add</b> button.</li>
+        </ol>
+        <p class="second tip">It reads English, Hindi and Malayalam, without the internet.</p>
+      </section>
+      <div class="chapter" id="songs" tabindex="-1">
+        <h2>Songs</h2>
+        <p class="lede">Finding them, adding them and correcting them</p>
+      </div>
+      <section class="job guide" id="find" tabindex="-1" aria-labelledby="find-title">
+        <h3 id="find-title">Find a song by its words</h3>
+        <p class="lede">When nobody remembers the title</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-find-dark.webp">
+          <img class="scene" src="images/guide-find-light.webp" width="1120" height="840" loading="lazy" alt="A search for three words of a verse finds the song and shows the line.">
+        </picture>
+        <ol class="steps">
+          <li>In <b>Live</b>, select the field <b>Find a song</b>.</li>
+          <li>Type a few words from any verse or the chorus.</li>
+          <li>Look at the line below each title. It shows where the words are.</li>
+          <li>Press <b>+ Add</b> to put the song in the service.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="new-song" tabindex="-1" aria-labelledby="new-song-title">
+        <h3 id="new-song-title">Add a new song</h3>
+        <p class="lede">Paste the words and Unveil makes the slides</p>
+        <ol class="steps">
+          <li>In <b>Live</b>, select <b>+</b> beside <b>Libraries</b>, then <b>New song</b>.</li>
+          <li>Paste all the words in the field <b>Lyrics</b>.</li>
+          <li>Check the sections and the slides that Unveil made.</li>
+          <li>Select the button <b>Save in</b> to keep the song.</li>
+        </ol>
+        <p class="second tip">Labels such as Verse 1 and Chorus in the text help. Without them, an empty line starts a new part.</p>
+      </section>
+      <section class="job guide" id="correct" tabindex="-1" aria-labelledby="correct-title">
+        <h3 id="correct-title">Correct a word during a song</h3>
+        <p class="lede">The screens wait until you say so</p>
+        <ol class="steps">
+          <li>Right-click the slide and select <b>Quick edit</b>.</li>
+          <li>Type the correction. The screens do not change.</li>
+          <li>Select <b>Apply to Live</b> to show it now, or <b>Save</b> to show it next time.</li>
+        </ol>
+      </section>
       <section class="job guide" id="propresenter" tabindex="-1" aria-labelledby="propresenter-title">
-        <h2 id="propresenter-title">Bring songs from ProPresenter</h2>
-        <p class="lede">Usually only once</p>
+        <h3 id="propresenter-title">Bring songs from ProPresenter</h3>
+        <p class="lede">A folder of songs, such as English Songs</p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/guide-import-dark.webp">
           <img class="scene" src="images/guide-import-light.webp" width="1400" height="798" loading="lazy" alt="Settings, Import and backups, with the button Import songs.">
         </picture>
         <ol class="steps">
           <li>Open <b>Settings</b>, then <b>Import and backups</b>.</li>
-          <li>Choose the main ProPresenter folder. Your library folders come along.</li>
-          <li>Wait for the result. It names what did not come across.</li>
-          <li>Open <b>Songs</b> and check a few songs in each folder.</li>
+          <li>Select <b>Import songs</b>. It is the first of the four buttons.</li>
+          <li>Select <b>Choose folder</b> and choose the folder of songs.</li>
+          <li>Read the result. It names the files that are not songs.</li>
         </ol>
-        <p class="second tip">The import does not change ProPresenter. The media stays where it is.</p>
+        <p class="second tip">The last button, <b>Import from ProPresenter</b>, brings the whole library with playlists and pictures. It replaces the library that is there.</p>
       </section>
-
       <section class="job guide" id="song" tabindex="-1" aria-labelledby="song-title">
-        <h2 id="song-title">Change the background of a song</h2>
+        <h3 id="song-title">Change the background of a song</h3>
         <p class="lede">A video for the verses, another for the chorus</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-media-dark.webp">
+          <img class="scene" src="images/guide-media-light.webp" width="1400" height="703" loading="lazy" alt="The media at the bottom of Live, with the menu of a video open.">
+        </picture>
         <ol class="steps">
           <li>In <b>Live</b>, open the song.</li>
-          <li>Drag a video from the media row to the start of the slides. The whole song uses it.</li>
-          <li>Drag another one to the place before the chorus. Only the chorus uses it.</li>
-          <li>For a few slides, hold <b>Shift</b> or <b>Cmd</b> and select them. On Windows, hold <b>Ctrl</b>. Then select a video.</li>
+          <li>Drag a video from the media at the bottom onto a slide. It runs to the end of that part.</li>
+          <li>Drag another one onto the first slide of the chorus.</li>
+          <li>For a few slides, hold <b>Shift</b> and select them. Then select a video.</li>
         </ol>
-        <p class="second tip">Without a selection, a press on a video shows it at once.</p>
+        <p class="second tip">If no slides are selected, a press on a video shows it at once.</p>
       </section>
-
+      <div class="chapter" id="bible" tabindex="-1">
+        <h2>Bible</h2>
+        <p class="lede">Typed or spoken</p>
+      </div>
       <section class="job guide" id="verse" tabindex="-1" aria-labelledby="verse-title">
-        <h2 id="verse-title">Show a Bible verse</h2>
+        <h3 id="verse-title">Show a Bible verse</h3>
         <p class="lede">In one language or several</p>
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="images/guide-bible-dark.webp">
           <img class="scene" src="images/guide-bible-light.webp" width="1400" height="998" loading="lazy" alt="The Bible page with one slide for each verse.">
         </picture>
         <ol class="steps">
-          <li>Select <b>Bible</b> at the top.</li>
-          <li>Select <b>+</b> in the row of short names to add a version. The first one is on top.</li>
-          <li>Type the reference in English, for example “john 3 16”.</li>
-          <li>Read the text of each version. A yellow line tells you about a difference.</li>
-          <li>Select the verse to show it.</li>
+          <li>In <b>Live</b>, select <b>Bible</b> at the top.</li>
+          <li>Type a reference, such as <b>john 3 16</b>. The book names are in English.</li>
+          <li>Add a second version with <b>+</b> beside the first one.</li>
+          <li>Select a verse to show it.</li>
         </ol>
       </section>
-
       <section class="job guide" id="voice" tabindex="-1" aria-labelledby="voice-title">
-        <h2 id="voice-title">Let Unveil hear the reference</h2>
-        <p class="lede">Needs the speaker’s microphone from the sound desk</p>
+        <h3 id="voice-title">Let Unveil hear the reference</h3>
+        <p class="lede">In English, Malayalam or both</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-voice-dark.webp">
+          <img class="scene" src="images/guide-voice-light.webp" width="1400" height="789" loading="lazy" alt="The page Voice lookup with the languages, the sound input and the level.">
+        </picture>
         <ol class="steps">
           <li>Open <b>Settings</b>, then <b>Voice lookup</b>. Select <b>Suggest</b>.</li>
-          <li>In <b>Sound input</b>, choose the speaker’s channel.</li>
+          <li>In <b>Sound input</b>, choose the channel of the speaker’s microphone.</li>
           <li>In <b>Language of the speaker</b>, choose English, Malayalam or both.</li>
           <li>In <b>Live</b>, turn on <b>Listen for verses</b>.</li>
           <li>When a verse appears at the bottom right, press <b>Enter</b> to show it. Only you see it until then.</li>
           <li>Use the pencil to correct it, or the cross to ignore it.</li>
         </ol>
       </section>
-
-      <section class="job guide" id="stream" tabindex="-1" aria-labelledby="stream-title">
-        <h2 id="stream-title">Set up the stream</h2>
-        <p class="lede">Words over the camera, separate from the room</p>
+      <div class="chapter" id="screens" tabindex="-1">
+        <h2>Screens, stream and camera</h2>
+        <p class="lede">Which picture goes where</p>
+      </div>
+      <section class="job guide" id="move" tabindex="-1" aria-labelledby="move-title">
+        <h3 id="move-title">Send a screen to another display</h3>
+        <p class="lede">When the projector shows the wrong thing</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-place-dark.webp">
+          <img class="scene small" src="images/guide-place-light.webp" width="768" height="1000" loading="lazy" alt="The menu below the preview of the main screens, with the displays and NDI.">
+        </picture>
         <ol class="steps">
-          <li>Add your camera in <b>Settings</b>, <b>More connections</b>, <b>Cameras</b>.</li>
-          <li>Open <b>Live stream</b> in the same place. Select the output that goes to the stream, and the camera.</li>
-          <li>In <b>Edit</b>, open <b>Looks</b>. Select the look for songs, then the stream, then a theme.</li>
-          <li>Do the same for the look for verses.</li>
-          <li>During the service, open <b>Stream</b> on the right to change the style in one press.</li>
+          <li>In <b>Live</b>, look below the small picture of that screen. It names the display.</li>
+          <li>Select the name.</li>
+          <li>Select the other display.</li>
+          <li>During a service, read the question and confirm.</li>
+        </ol>
+        <p class="second tip"><b>Alt+7</b>, <b>Alt+8</b> and <b>Alt+9</b> turn the main screens, Stage and the stream off and on. On a Mac, it is the Option key.</p>
+      </section>
+      <section class="job guide" id="camera" tabindex="-1" aria-labelledby="camera-title">
+        <h3 id="camera-title">Show the camera</h3>
+        <p class="lede">Full screen, or behind the words</p>
+        <ol class="steps">
+          <li>Select <b>Cameras</b> at the bottom of <b>Live</b>.</li>
+          <li>Select <b>Full</b> to show only the camera, or <b>Behind words</b>.</li>
+          <li>Select a slide. Its words appear over the camera.</li>
+          <li>To end it, select the camera icon beside the <b>Main screens</b> picture.</li>
+        </ol>
+        <p class="second tip">A new camera is added in the same place, with <b>Add a camera</b>.</p>
+      </section>
+      <section class="job guide" id="stream" tabindex="-1" aria-labelledby="stream-title">
+        <h3 id="stream-title">Set up the stream</h3>
+        <p class="lede">The words over the camera, for people at home</p>
+        <ol class="steps">
+          <li>Open <b>Settings</b>, then <b>More connections</b>, then <b>Live stream</b>.</li>
+          <li>Select the output that goes to the stream.</li>
+          <li>Select your camera below <b>Camera behind the words</b>.</li>
+          <li>Show a song. The stream shows it low over the camera.</li>
         </ol>
       </section>
-
-      <section class="job guide" id="learn-it" tabindex="-1" aria-labelledby="learn-it-title">
-        <h2 id="learn-it-title">Practise without an audience</h2>
-        <p class="lede">Nothing reaches the screens or the stream</p>
+      <section class="job guide" id="obs" tabindex="-1" aria-labelledby="obs-title">
+        <h3 id="obs-title">Send the picture to OBS</h3>
+        <p class="lede">Over the network, with NDI</p>
         <ol class="steps">
-          <li>Open <b>More</b>. On a Mac, open the <b>File</b> menu.</li>
-          <li>Select <b>Practise with a service…</b>, then <b>Start</b> next to <b>Trainer</b>.</li>
-          <li>Read the task at the top and do it with the real controls.</li>
-          <li>Select <b>Hint</b> if you are stuck, or <b>Skip</b>.</li>
-          <li>Select <b>Leave practice</b> when you have had enough.</li>
+          <li>In <b>Edit</b>, open <b>Outputs</b>.</li>
+          <li>Select <b>Add screen</b>, then <b>Two sources for OBS</b>.</li>
+          <li>Select the camera, then <b>Add sources</b>.</li>
+          <li>In OBS, add an NDI source for each one. OBS needs its free NDI plugin.</li>
+          <li>Show a slide and check it in OBS.</li>
+        </ol>
+        <p class="second tip">A Windows computer also needs the free NDI Tools.</p>
+      </section>
+      <section class="job guide" id="stage" tabindex="-1" aria-labelledby="stage-title">
+        <h3 id="stage-title">Send a message to the stage</h3>
+        <p class="lede">Only the people on the platform see it</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-stage-dark.webp">
+          <img class="scene small" src="images/guide-stage-light.webp" width="768" height="740" loading="lazy" alt="The tab Messages with a field for the stage and ready texts.">
+        </picture>
+        <ol class="steps">
+          <li>In <b>Live</b>, press <b>M</b>.</li>
+          <li>Type a short message, or choose a ready one.</li>
+          <li>Press <b>Enter</b>.</li>
+          <li>Press <b>F6</b> to take it away.</li>
+        </ol>
+      </section>
+      <div class="chapter" id="sound" tabindex="-1">
+        <h2>Sound and video</h2>
+        <p class="lede">What people hear</p>
+      </div>
+      <section class="job guide" id="headphones" tabindex="-1" aria-labelledby="headphones-title">
+        <h3 id="headphones-title">Listen before it plays</h3>
+        <p class="lede">On your headphones, not in the room</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-sound-dark.webp">
+          <img class="scene" src="images/guide-sound-light.webp" width="1400" height="789" loading="lazy" alt="The page Audio with the channels for music and the headphones.">
+        </picture>
+        <ol class="steps">
+          <li>Open <b>Settings</b>, then <b>Audio</b>. Select your headphones in <b>Headphones</b>.</li>
+          <li>In <b>Live</b>, right-click a video or a track in the media.</li>
+          <li>Select <b>Listen on headphones</b>.</li>
+          <li>Select <b>Stop</b> to end it.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="youtube" tabindex="-1" aria-labelledby="youtube-title">
+        <h3 id="youtube-title">Show a YouTube video</h3>
+        <p class="lede">On one main screen, never on the stream</p>
+        <ol class="steps">
+          <li>Turn on <b>YouTube videos</b> in <b>Settings</b>, <b>Import and backups</b>. You do this once.</li>
+          <li>Copy the link of the video.</li>
+          <li>In <b>Live</b>, select <b>+</b> next to the service name, then <b>YouTube video…</b></li>
+          <li>Paste the link and select <b>Add to the service</b>.</li>
+          <li>Select the item, then its card, to show it. <b>Clear all</b> closes it at once.</li>
+        </ol>
+        <p class="second tip">It needs the internet, and YouTube can show an advertisement first. A video file is safer.</p>
+      </section>
+      <div class="chapter" id="care" tabindex="-1">
+        <h2>Care during the service</h2>
+        <p class="lede">Four buttons that everybody at the desk should know</p>
+      </div>
+      <section class="job guide" id="lock" tabindex="-1" aria-labelledby="lock-title">
+        <h3 id="lock-title">Lock the screens</h3>
+        <p class="lede">Nobody can change them by accident</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-safety-dark.webp">
+          <img class="scene small" src="images/guide-safety-light.webp" width="768" height="400" loading="lazy" alt="The buttons Lock, Quick line, Private and Emergency above Clear all and Next.">
+        </picture>
+        <ol class="steps">
+          <li>Select <b>Lock</b> at the bottom right of <b>Live</b>.</li>
+          <li>The button says <b>Locked</b>. <b>F1</b> and <b>F2</b> still clear the screens.</li>
+          <li>To end it, select <b>Locked</b>, then <b>Unlock</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="private" tabindex="-1" aria-labelledby="private-title">
+        <h3 id="private-title">Keep a moment off the stream</h3>
+        <p class="lede">For a prayer or a testimony</p>
+        <ol class="steps">
+          <li>Select <b>Private</b>. The stream shows a still picture, and the room does not change.</li>
+          <li>Ask the sound team to mute the stream. Unveil cannot mute the microphones.</li>
+          <li>Select <b>Private on</b> to return.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="emergency" tabindex="-1" aria-labelledby="emergency-title">
+        <h3 id="emergency-title">Show an emergency message</h3>
+        <p class="lede">In the room and on the stage, never on the stream</p>
+        <ol class="steps">
+          <li>Select <b>Emergency</b>.</li>
+          <li>Find the text that you need.</li>
+          <li>Read which screens show it.</li>
+          <li>Select <b>Show in the room</b>.</li>
+          <li>To remove it, select <b>Emergency on</b>, then <b>Remove it</b>.</li>
+        </ol>
+        <p class="second tip">It does not replace the fire alarm. Follow the plan of your church.</p>
+      </section>
+      <section class="job guide" id="phone" tabindex="-1" aria-labelledby="phone-title">
+        <h3 id="phone-title">Change slides from a phone</h3>
+        <p class="lede">On the church’s own Wi-Fi</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-phones-dark.webp">
+          <img class="scene" src="images/guide-phones-light.webp" width="1400" height="789" loading="lazy" alt="The page Phones and screens in Settings.">
+        </picture>
+        <ol class="steps">
+          <li>Open <b>Settings</b>, then <b>Phones and screens</b>.</li>
+          <li>Turn on <b>Let phones and screens connect</b>.</li>
+          <li>Select <b>Pair a phone</b> and scan the picture with the phone.</li>
+          <li>Type a name on the phone and select <b>Pair</b>.</li>
         </ol>
       </section>
       </div>
     </div>
-    <script>
-      // Marks the part that is on screen, in the list and for screen readers.
-      const links = [...document.querySelectorAll('.index a')], strip = document.querySelector('.index');
-      const mark = (id) => links.forEach((link) => {
-        const here = link.hash === '#' + id;
-        if (here === link.hasAttribute('aria-current')) return;
-        if (!here) return link.removeAttribute('aria-current');
-        link.setAttribute('aria-current', 'true');
-        if (strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: link.offsetLeft - 20 });
-      });
-      const seen = new IntersectionObserver((parts) => parts.forEach((part) => part.isIntersecting && mark(part.target.id)), { rootMargin: '-35% 0px -64% 0px' });
-      document.querySelectorAll('.job').forEach((part) => seen.observe(part));
-    </script>
   </main>
   <footer>
     <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>

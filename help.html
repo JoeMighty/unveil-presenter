@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help · Unveil</title>
+  <meta name="description" content="What to do when something goes wrong in Unveil: wrong words, a black screen, no sound, no camera, a stopped import and more.">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1738" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/touch-icon.png">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="rail">
+    <a href="index.html">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/unveil-logo-small-white.svg">
+        <img src="images/unveil-logo-small-navy.svg" width="133" height="28" alt="Unveil, home page">
+      </picture>
+    </a>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="help.html" aria-current="page">Help</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="tested.html">Tested</a></li>
+        <li><a href="changes.html">Changes</a></li>
+        <li class="wide-only"><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="title">
+      <svg class="veil" viewBox="0 0 160 160" aria-hidden="true"><path d="M0 0H160C160 96 104 152 0 160Z"/></svg>
+      <div class="pair">
+        <h1>When something goes wrong</h1>
+        <div class="about">
+          <p class="lede">23 problems, and what to do about each</p>
+          <p>During a service, start with <b>F2</b> to clear the words, or <b>F9</b> to let Unveil look for the reason.</p>
+          <p class="second">To learn how a part works, <a href="guides.html">read the guides</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour">
+      <nav class="index grouped" aria-label="On this page">
+        <ul>
+          <li class="group"><a href="#now">Something is wrong right now</a>
+            <ul>
+              <li><a href="#wrong-slide">The wrong words are on the screens</a></li>
+              <li><a href="#black">A screen is black or does not change</a></li>
+              <li><a href="#cannot-press">My keys do nothing</a></li>
+              <li><a href="#stopped">The computer stopped during the service</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#pictures">Words and pictures</a>
+            <ul>
+              <li><a href="#missing-words">The words are missing on one screen</a></li>
+              <li><a href="#projector">The projector shows nothing</a></li>
+              <li><a href="#obs-empty">OBS or the stream has no picture</a></li>
+              <li><a href="#camera-stays">The camera covers everything</a></li>
+              <li><a href="#camera-none">The camera has no picture</a></li>
+              <li><a href="#old-words">My correction does not show</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#hearing">Sound and voice</a>
+            <ul>
+              <li><a href="#no-sound">There is no sound</a></li>
+              <li><a href="#no-verse">Unveil does not hear the verses</a></li>
+              <li><a href="#wrong-verse">It showed the wrong verse</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#planning">Planning and importing</a>
+            <ul>
+              <li><a href="#import-stops">The import of songs stopped</a></li>
+              <li><a href="#no-libraries">It says that there is no Libraries folder</a></li>
+              <li><a href="#no-song">I cannot find a song</a></li>
+              <li><a href="#no-ask">I do not see the box Ask</a></li>
+              <li><a href="#no-announcement">An announcement is not on the stream</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#devices">Phones, buttons and links</a>
+            <ul>
+              <li><a href="#phone-lost">The phone says Not connected</a></li>
+              <li><a href="#deck">A Stream Deck key does nothing</a></li>
+              <li><a href="#youtube-stops">A YouTube video does not play</a></li>
+              <li><a href="#blocked">The computer blocks the installer</a></li>
+            </ul>
+          </li>
+          <li class="group"><a href="#tell">Tell us what happened</a>
+            <ul>
+              <li><a href="#report">Report a fault</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div>
+      <div class="chapter" id="now" tabindex="-1">
+        <h2>Something is wrong right now</h2>
+        <p class="lede">The quickest safe step first</p>
+      </div>
+      <section class="job guide" id="wrong-slide" tabindex="-1" aria-labelledby="wrong-slide-title">
+        <h3 id="wrong-slide-title">The wrong words are on the screens</h3>
+        <p class="lede">Replace them, or clear them</p>
+        <ol class="steps">
+          <li>If you see the right slide, select it. It takes the place of the wrong one.</li>
+          <li>If you do not, press <b>F2</b>. The words go, and the background and the music stay.</li>
+          <li>To clear everything, press <b>F1</b>.</li>
+          <li>Find the right song on the left and select its slide.</li>
+        </ol>
+        <p class="second tip">Do not press Space after a clear. It brings the same slide back.</p>
+      </section>
+      <section class="job guide" id="black" tabindex="-1" aria-labelledby="black-title">
+        <h3 id="black-title">A screen is black or does not change</h3>
+        <p class="lede">Let Unveil look for the reason</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-emergency-dark.webp">
+          <img class="scene" src="images/guide-emergency-light.webp" width="1400" height="718" loading="lazy" alt="The Emergency panel names the reason and offers a fix.">
+        </picture>
+        <ol class="steps">
+          <li>Send the slide again.</li>
+          <li>If nothing changes, press <b>F9</b>. The check does not change the screens.</li>
+          <li>Select what you see, such as <b>Blank or black screen</b>.</li>
+          <li>Read the reason. Select <b>Run</b> to apply the fix.</li>
+        </ol>
+        <p class="second tip">Check the projector too: its power, its cable and its input.</p>
+      </section>
+      <section class="job guide" id="cannot-press" tabindex="-1" aria-labelledby="cannot-press-title">
+        <h3 id="cannot-press-title">My keys do nothing</h3>
+        <p class="lede">Three usual reasons</p>
+        <ol class="steps">
+          <li>Look at the button <b>Lock</b> at the bottom right. If it says <b>Locked</b>, select it, then <b>Unlock</b>.</li>
+          <li>If you type in a field, press <b>Esc</b>. The keys then belong to the slides again.</li>
+          <li>If a bar at the top says <b>Practice</b>, the screens do not change. Select <b>Leave practice</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="stopped" tabindex="-1" aria-labelledby="stopped-title">
+        <h3 id="stopped-title">The computer stopped during the service</h3>
+        <p class="lede">Go back to the last slide</p>
+        <ol class="steps">
+          <li>Start Unveil again. The screens stay empty until you press.</li>
+          <li>Select <b>Go back on air</b>. The last slide returns.</li>
+          <li>If you want to look first, select <b>Resume session</b>.</li>
+        </ol>
+        <p class="second tip">This works for 12 hours after the stop.</p>
+      </section>
+      <div class="chapter" id="pictures" tabindex="-1">
+        <h2>Words and pictures</h2>
+        <p class="lede">Something is missing</p>
+      </div>
+      <section class="job guide" id="missing-words" tabindex="-1" aria-labelledby="missing-words-title">
+        <h3 id="missing-words-title">The words are missing on one screen</h3>
+        <p class="lede">The other screens are right</p>
+        <ol class="steps">
+          <li>Look at the eye beside the small picture of that screen. If it has a line through it, select it.</li>
+          <li>Press <b>Alt+6</b>. The look follows the item again.</li>
+          <li>If the words stay away, press <b>F9</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="projector" tabindex="-1" aria-labelledby="projector-title">
+        <h3 id="projector-title">The projector shows nothing</h3>
+        <p class="lede">The other screens work</p>
+        <ol class="steps">
+          <li>Check the cable, the power and the input of the projector.</li>
+          <li>In <b>Edit</b>, open <b>Outputs</b> and look below <b>Connected to this computer</b>.</li>
+          <li>If the projector is not there, connect it again.</li>
+          <li>If it says <b>Not used</b>, give it to a screen.</li>
+        </ol>
+        <p class="second tip">When a cable comes out, the picture returns by itself as soon as it is back.</p>
+      </section>
+      <section class="job guide" id="obs-empty" tabindex="-1" aria-labelledby="obs-empty-title">
+        <h3 id="obs-empty-title">OBS or the stream has no picture</h3>
+        <p class="lede">The room is fine</p>
+        <ol class="steps">
+          <li>Look at the button <b>Stream</b> at the top. It must say <b>On</b>.</li>
+          <li>In OBS, open the NDI source again and select its name.</li>
+          <li>If the name is not there, check that both computers are on the same network.</li>
+          <li>If Unveil says that NDI is missing, install the free NDI Tools from ndi.video and start Unveil again.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="camera-stays" tabindex="-1" aria-labelledby="camera-stays-title">
+        <h3 id="camera-stays-title">The camera covers everything</h3>
+        <p class="lede">It stays on until you end it</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-layers-dark.webp">
+          <img class="scene small" src="images/guide-layers-light.webp" width="768" height="960" loading="lazy" alt="The camera icon is the third button beside the preview.">
+        </picture>
+        <ol class="steps">
+          <li>Select a slide. Its words appear over the camera.</li>
+          <li>To take the camera away, select the camera icon beside the <b>Main screens</b> picture.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="camera-none" tabindex="-1" aria-labelledby="camera-none-title">
+        <h3 id="camera-none-title">The camera has no picture</h3>
+        <p class="lede">The words go on without it</p>
+        <ol class="steps">
+          <li>Check the cable and that the camera is on.</li>
+          <li>Close other programs that use the camera.</li>
+          <li>On a Mac, open <b>System Settings</b>, <b>Privacy &amp; Security</b>, <b>Camera</b>, and allow Unveil.</li>
+          <li>The picture returns by itself.</li>
+        </ol>
+        <p class="second tip">A video mixer can give its USB picture to one computer only.</p>
+      </section>
+      <section class="job guide" id="old-words" tabindex="-1" aria-labelledby="old-words-title">
+        <h3 id="old-words-title">My correction does not show</h3>
+        <p class="lede">The live slide keeps its words</p>
+        <ol class="steps">
+          <li>Look for <b>New version</b> on the slide.</li>
+          <li>Select <b>Apply to Live</b> to show it now.</li>
+          <li>Or select the slide again.</li>
+        </ol>
+      </section>
+      <div class="chapter" id="hearing" tabindex="-1">
+        <h2>Sound and voice</h2>
+        <p class="lede">People hear nothing, or Unveil does not</p>
+      </div>
+      <section class="job guide" id="no-sound" tabindex="-1" aria-labelledby="no-sound-title">
+        <h3 id="no-sound-title">There is no sound</h3>
+        <p class="lede">Unveil shows an amber triangle</p>
+        <ol class="steps">
+          <li>Select <b>Audio</b> below the slides.</li>
+          <li>If it says <b>No device</b>, select <b>Audio settings</b>.</li>
+          <li>Choose the <b>Output device</b>.</li>
+          <li>Before the service, select <b>Play test sound</b>.</li>
+        </ol>
+        <p class="second tip">A video behind the words has no sound until you choose <b>Sound on</b> in its menu.</p>
+      </section>
+      <section class="job guide" id="no-verse" tabindex="-1" aria-labelledby="no-verse-title">
+        <h3 id="no-verse-title">Unveil does not hear the verses</h3>
+        <p class="lede">The speaker says a reference and nothing comes</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-voice-dark.webp">
+          <img class="scene" src="images/guide-voice-light.webp" width="1400" height="789" loading="lazy" alt="The bar Input level shows whether sound arrives.">
+        </picture>
+        <ol class="steps">
+          <li>Look at <b>Listen for verses</b> below the service. It must be on.</li>
+          <li>Open <b>Settings</b>, then <b>Voice lookup</b>, and speak. The bar <b>Input level</b> must move.</li>
+          <li>If it does not, choose another channel in <b>Sound input</b>.</li>
+          <li>Check <b>Language of the speaker</b>.</li>
+          <li>If the computer blocks the microphone, allow it in the privacy settings.</li>
+        </ol>
+        <p class="second tip">It hears spoken references only. A verse that is quoted without its place is not found.</p>
+      </section>
+      <section class="job guide" id="wrong-verse" tabindex="-1" aria-labelledby="wrong-verse-title">
+        <h3 id="wrong-verse-title">It showed the wrong verse</h3>
+        <p class="lede">Take it back and type the right one</p>
+        <ol class="steps">
+          <li>Press <b>Backspace</b>. The slide from before returns.</li>
+          <li>Select <b>Bible</b>, type the reference and select the verse.</li>
+          <li>If it happens often, choose <b>Suggest</b> in <b>Settings</b>, <b>Voice lookup</b>.</li>
+        </ol>
+      </section>
+      <div class="chapter" id="planning" tabindex="-1">
+        <h2>Planning and importing</h2>
+        <p class="lede">Before the service</p>
+      </div>
+      <section class="job guide" id="import-stops" tabindex="-1" aria-labelledby="import-stops-title">
+        <h3 id="import-stops-title">The import of songs stopped</h3>
+        <p class="lede">No song is lost</p>
+        <ol class="steps">
+          <li>Update to beta 7. It corrects the usual reason.</li>
+          <li>Open <b>Settings</b>, <b>Import and backups</b>, and select <b>Import songs</b> again. Songs that are there are skipped.</li>
+          <li>If it stops again, read the reason in the window.</li>
+          <li>Copy the folder to the desktop and try from there.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="no-libraries" tabindex="-1" aria-labelledby="no-libraries-title">
+        <h3 id="no-libraries-title">It says that there is no Libraries folder</h3>
+        <p class="lede">You used the button for the whole library</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-import-dark.webp">
+          <img class="scene" src="images/guide-import-light.webp" width="1400" height="798" loading="lazy" alt="Import songs is the first button below Move from another program.">
+        </picture>
+        <ol class="steps">
+          <li>Close the message.</li>
+          <li>Select <b>Import songs</b>, the first of the four buttons.</li>
+          <li>Select <b>Choose folder</b> and choose the folder of songs.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="no-song" tabindex="-1" aria-labelledby="no-song-title">
+        <h3 id="no-song-title">I cannot find a song</h3>
+        <p class="lede">It can be in another folder</p>
+        <ol class="steps">
+          <li>Select <b>All songs</b> at the top left.</li>
+          <li>Type three or four words of the song, not the title.</li>
+          <li>If it is not there, select <b>+</b> beside <b>Libraries</b> and add it.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="no-ask" tabindex="-1" aria-labelledby="no-ask-title">
+        <h3 id="no-ask-title">I do not see the box Ask</h3>
+        <p class="lede">It is in the left column of Live</p>
+        <ol class="steps">
+          <li>Open a service. Without one, there is no box.</li>
+          <li>If you use the simple view, select <b>More</b>, then <b>Full view</b>.</li>
+          <li>In a narrow column, look for a small button with the name <b>Ask</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="no-announcement" tabindex="-1" aria-labelledby="no-announcement-title">
+        <h3 id="no-announcement-title">An announcement is not on the stream</h3>
+        <p class="lede">That is on purpose</p>
+        <ol class="steps">
+          <li>Show the announcement.</li>
+          <li>Find <b>This announcement shows on</b> in <b>Live</b>.</li>
+          <li>Select <b>Main screens and stream</b>.</li>
+        </ol>
+        <p class="second tip">Announcements stay in the room unless you choose this.</p>
+      </section>
+      <div class="chapter" id="devices" tabindex="-1">
+        <h2>Phones, buttons and links</h2>
+        <p class="lede">The things around the computer</p>
+      </div>
+      <section class="job guide" id="phone-lost" tabindex="-1" aria-labelledby="phone-lost-title">
+        <h3 id="phone-lost-title">The phone says Not connected</h3>
+        <p class="lede">Its buttons do nothing</p>
+        <ol class="steps">
+          <li>Check that the phone uses the Wi-Fi of the church.</li>
+          <li>Wait. The phone connects again by itself.</li>
+          <li>If it does not, pair it again in <b>Settings</b>, <b>Phones and screens</b>.</li>
+        </ol>
+        <p class="second tip">A press that did not arrive is never sent later.</p>
+      </section>
+      <section class="job guide" id="deck" tabindex="-1" aria-labelledby="deck-title">
+        <h3 id="deck-title">A Stream Deck key does nothing</h3>
+        <p class="lede">Look at the key for the lock</p>
+        <ol class="steps">
+          <li>If the key <b>Lock</b> is orange, unlock the output.</li>
+          <li>If the keys say <b>Practice</b>, end the practice in Unveil.</li>
+          <li>In Companion, check that the connection is green.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="youtube-stops" tabindex="-1" aria-labelledby="youtube-stops-title">
+        <h3 id="youtube-stops-title">A YouTube video does not play</h3>
+        <p class="lede">Read the box above the safety buttons</p>
+        <ol class="steps">
+          <li>If the internet does not answer, check the network and select the card again.</li>
+          <li>If the owner allows it only on YouTube, ask for the file.</li>
+          <li>If the menu has no YouTube video, turn it on in <b>Settings</b>, <b>Import and backups</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="blocked" tabindex="-1" aria-labelledby="blocked-title">
+        <h3 id="blocked-title">The computer blocks the installer</h3>
+        <p class="lede">It is a test version without a signature</p>
+        <ol class="steps">
+          <li>On Windows, select <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>On a Mac, open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and select <b>Open Anyway</b>.</li>
+        </ol>
+        <p class="second tip">Do this only with a file that you got from the person who looks after Unveil in your church.</p>
+      </section>
+      <div class="chapter" id="tell" tabindex="-1">
+        <h2>Tell us what happened</h2>
+        <p class="lede">So that it can be corrected</p>
+      </div>
+      <section class="job guide" id="report" tabindex="-1" aria-labelledby="report-title">
+        <h3 id="report-title">Report a fault</h3>
+        <p class="lede">A picture says the most</p>
+        <ol class="steps">
+          <li>Take a photo or a screenshot of the whole window.</li>
+          <li>Write what you pressed and what you expected.</li>
+          <li>Add the version. It is in <b>Settings</b>, <b>Updates</b>.</li>
+          <li>Add the file <b>core.log</b>. On Windows, it is in the folder <b>%LOCALAPPDATA%\Unveil\logs</b>. On a Mac, it is in <b>~/Library/Application Support/Unveil/logs</b>.</li>
+          <li>Send them to the person who gave you Unveil.</li>
+        </ol>
+        <p class="second tip">Do not send the file settings.json. It holds a private code of that computer.</p>
+      </section>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>Designed and developed by Jobin Bennykutty for Transformation Church.</p>
+    <p><a href="changes.html">What changed</a> <a href="about.html">About and credits</a></p>
+    <p>Free software under GPL 3.</p>
+  </footer>
+</body>
+</html>

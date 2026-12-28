@@ -347,3 +347,19 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
 @media (max-width: 374px) { .rail ul { gap: 0; font-size: 0.9375rem; } }
 @media print { .veil { display: none; } .opening .words, .opening .line { color: #000; } }
 .guide .scene { width: 100%; max-width: 700px; height: auto; margin: 24px 0 28px; border: 1px solid var(--line); }
+.guide .scene.small { max-width: 384px; }
+.guide h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem); line-height: 1.15; }
+.chapter { margin-top: clamp(80px, 9vw, 144px); padding-top: 24px; border-top: 3px solid var(--link); }
+.chapter:first-child { margin-top: 0; }
+.chapter + .guide { margin-top: 48px; }
+.steps b { overflow-wrap: anywhere; }
+.grouped > ul { max-height: calc(100vh - var(--rail) - 64px); overflow-y: auto; scrollbar-width: thin; }
+.grouped .group > a { font-weight: 600; color: var(--text); }
+.grouped .group + .group { margin-top: 16px; }
+.grouped .group ul { position: static; margin: 0; }
+.grouped .group ul a { padding: 6px 0 6px 16px; font-size: .9375rem; }
+@media (max-width: 1080px) {
+  .grouped > ul { max-height: none; overflow: visible; }
+  .grouped .group + .group { margin-top: 0; }
+  .grouped .group ul { display: none; }
+}
