@@ -346,3 +346,4 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
 }
 @media (max-width: 374px) { .rail ul { gap: 0; font-size: 0.9375rem; } }
 @media print { .veil { display: none; } .opening .words, .opening .line { color: #000; } }
+.guide .scene { width: 100%; max-width: 700px; height: auto; margin: 24px 0 28px; border: 1px solid var(--line); }

@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-1%2C795_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,795 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C231_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,231 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-107-18265E?style=plastic&amp;labelColor=0E1738" alt="107 features">
+  <img src="https://img.shields.io/badge/App_tests-1%2C832_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,832 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C329_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,329 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-112-18265E?style=plastic&amp;labelColor=0E1738" alt="112 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
@@ -45,10 +45,10 @@
 
 | | |
 | --- | --- |
-| **App tests** | 1,795 passed on 28 December 2026 |
-| **Engine tests** | 1,231 passed on 28 December 2026 |
-| **App and engine together** | 222 passed on 28 December 2026 |
-| **Features** | 107 in the app |
+| **App tests** | 1,832 passed on 28 December 2026 |
+| **Engine tests** | 1,329 passed on 28 December 2026 |
+| **App and engine together** | 224 passed on 28 December 2026 |
+| **Features** | 112 in the app |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
 
@@ -64,14 +64,14 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 | **Screens** | Themes and looks, the camera beside the words, names and events, 20 transitions, a screen sent elsewhere from its preview, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
 | **Stream** | Its own style over the camera, names and titles, a private moment, several NDI pictures and chapters for the video |
 | **Stage and band** | Words now and next, the time, notes from the booth, chords on phones and requests from the stage |
-| **Media** | Video behind the words, a preview in the tile, loop or once, folders, drop on a slide, even sound, a camera that stays on, PowerPoint and PDF |
-| **Listening** | Offers a spoken Bible reference and marks the slide that is being sung. Both run on the computer and are off until turned on |
-| **Before the service** | Planning by dragging, a box to ask for songs, a speaker’s message as slides, words from PowerPoint and PDF, templates, readiness, a full run-through, sign off on a phone, church events and roles |
+| **Media** | Video behind the words, a preview in the tile, loop or once, folders, drop on a slide, even sound, a camera that stays on, headphones for the operator, PowerPoint, PDF and YouTube |
+| **Listening** | Offers a spoken Bible reference, in English or Malayalam, and marks the slide that is being sung. Both run on the computer and are off until turned on |
+| **Before the service** | Planning by dragging, a box to ask for songs, a speaker’s message as slides, words from PowerPoint, PDF and pictures of text, templates, readiness, a full run-through, sign off on a phone, church events and roles |
 | **During the service** | Lock, emergency message, simple view, phone remote, spare computer and return after a power cut |
-| **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide in the app |
+| **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide with pictures in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 107 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 112 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
