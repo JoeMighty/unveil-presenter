@@ -363,3 +363,10 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .grouped .group + .group { margin-top: 0; }
   .grouped .group ul { display: none; }
 }
+.proof { margin-top: 16px; }
+.versions .proof li { display: block; padding: 6px 0 6px 28px; color: var(--second); }
+.versions .proof li::before { left: 0; top: 13px; width: 12px; height: 12px; border: 2px solid var(--line); background: none; }
+.versions .proof li::after { content: none; }
+.versions .proof li:last-child::before { border-color: var(--line); background: none; }
+.versions .proof .done, .versions .proof .done:last-child { color: var(--text); }
+.versions .proof .done::before, .versions .proof .done:last-child::before { border-color: var(--link); background: var(--link); }
