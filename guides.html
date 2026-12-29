@@ -39,8 +39,8 @@
       <div class="pair">
         <h1>How to use it</h1>
         <div class="about">
-          <p class="lede">25 short guides, most with a picture</p>
-          <p>They follow beta 7. The app has the full guide under <b>Help</b>, and it works without the internet.</p>
+          <p class="lede">29 short guides, most with a picture</p>
+          <p>They follow beta 8. The app has the full guide under <b>Help</b>, and it works without the internet.</p>
           <p class="second">Something is wrong? <a href="help.html">Go to Help</a>.</p>
         </div>
       </div>
@@ -81,15 +81,19 @@
           </li>
           <li class="group"><a href="#screens">Screens, stream and camera</a>
             <ul>
+              <li><a href="#see">See what every screen shows</a></li>
+              <li><a href="#look">Change how verses look on one screen</a></li>
               <li><a href="#move">Send a screen to another display</a></li>
               <li><a href="#camera">Show the camera</a></li>
               <li><a href="#stream">Set up the stream</a></li>
               <li><a href="#obs">Send the picture to OBS</a></li>
+              <li><a href="#obs-link">Send the words to OBS without NDI</a></li>
               <li><a href="#stage">Send a message to the stage</a></li>
             </ul>
           </li>
           <li class="group"><a href="#sound">Sound and video</a>
             <ul>
+              <li><a href="#tint">Give the videos one colour</a></li>
               <li><a href="#headphones">Listen before it plays</a></li>
               <li><a href="#youtube">Show a YouTube video</a></li>
             </ul>
@@ -321,6 +325,35 @@
         <h2>Screens, stream and camera</h2>
         <p class="lede">Which picture goes where</p>
       </div>
+      <section class="job guide" id="see" tabindex="-1" aria-labelledby="see-title">
+        <h3 id="see-title">See what every screen shows</h3>
+        <p class="lede">Without walking to the back of the hall</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-outputs-dark.webp">
+          <img class="scene" src="images/guide-outputs-light.webp" width="1400" height="788" loading="lazy" alt="Every output side by side, each with its name, its state and its place.">
+        </picture>
+        <ol class="steps">
+          <li>In <b>Live</b>, look at the buttons above the previews: <b>All</b>, <b>Main screens</b>, <b>Stage</b> and <b>Stream</b>.</li>
+          <li>Select one to see those screens large. The screens do not change.</li>
+          <li>Press a small picture to make it the large one.</li>
+          <li>To see every output side by side, press <b>Ctrl+5</b>.</li>
+        </ol>
+      </section>
+      <section class="job guide" id="look" tabindex="-1" aria-labelledby="look-title">
+        <h3 id="look-title">Change how verses look on one screen</h3>
+        <p class="lede">Or songs, announcements and presentations</p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="images/guide-look-dark.webp">
+          <img class="scene" src="images/guide-look-light.webp" width="1400" height="752" loading="lazy" alt="The page of one screen, with everything that it can show and its theme.">
+        </picture>
+        <ol class="steps">
+          <li>In <b>Edit</b>, open <b>Outputs</b> and select the screen.</li>
+          <li>Select <b>Edit look</b>.</li>
+          <li>Select what you want to change, such as <b>Bible verses</b>.</li>
+          <li>Select <b>Change theme</b> and choose one, or <b>Edit theme</b> to change the one that is there.</li>
+          <li>Look at the picture. Only this screen changes, and <b>Undo</b> takes it back.</li>
+        </ol>
+      </section>
       <section class="job guide" id="move" tabindex="-1" aria-labelledby="move-title">
         <h3 id="move-title">Send a screen to another display</h3>
         <p class="lede">When the projector shows the wrong thing</p>
@@ -329,8 +362,8 @@
           <img class="scene small" src="images/guide-place-light.webp" width="768" height="1000" loading="lazy" alt="The menu below the preview of the main screens, with the displays and NDI.">
         </picture>
         <ol class="steps">
-          <li>In <b>Live</b>, look below the small picture of that screen. It names the display.</li>
-          <li>Select the name.</li>
+          <li>In <b>Live</b>, look below the picture of that screen. It names the display.</li>
+          <li>Select <b>Send to…</b> beside it. This moves the real picture.</li>
           <li>Select the other display.</li>
           <li>During a service, read the question and confirm.</li>
         </ol>
@@ -369,6 +402,18 @@
         </ol>
         <p class="second tip">A Windows computer also needs the free NDI Tools.</p>
       </section>
+      <section class="job guide" id="obs-link" tabindex="-1" aria-labelledby="obs-link-title">
+        <h3 id="obs-link-title">Send the words to OBS without NDI</h3>
+        <p class="lede">With a link, also as a backup</p>
+        <ol class="steps">
+          <li>In <b>Edit</b>, open <b>Outputs</b> and select the screen for the stream.</li>
+          <li>In <b>Destination</b>, select <b>Web link for OBS</b>, then <b>Apply</b>.</li>
+          <li>Select <b>Copy link</b>.</li>
+          <li>In OBS, add a browser source. Paste the link, and set the width to 1920 and the height to 1080.</li>
+          <li>Put it above the camera, and show a slide.</li>
+        </ol>
+        <p class="second tip">It is best for words. Use NDI for full screen video. Do not give the link to anybody.</p>
+      </section>
       <section class="job guide" id="stage" tabindex="-1" aria-labelledby="stage-title">
         <h3 id="stage-title">Send a message to the stage</h3>
         <p class="lede">Only the people on the platform see it</p>
@@ -387,6 +432,16 @@
         <h2>Sound and video</h2>
         <p class="lede">What people hear</p>
       </div>
+      <section class="job guide" id="tint" tabindex="-1" aria-labelledby="tint-title">
+        <h3 id="tint-title">Give the videos one colour</h3>
+        <p class="lede">So that different backgrounds fit together</p>
+        <ol class="steps">
+          <li>In <b>Live</b>, right-click a video in the media and select <b>Colour…</b></li>
+          <li>Choose the colour and the strength. <b>Darken</b> keeps a dark colour dark.</li>
+          <li>Select <b>Save colour</b>.</li>
+          <li>If the video is on the screens, the colour comes with the next slide.</li>
+        </ol>
+      </section>
       <section class="job guide" id="headphones" tabindex="-1" aria-labelledby="headphones-title">
         <h3 id="headphones-title">Listen before it plays</h3>
         <p class="lede">On your headphones, not in the room</p>
