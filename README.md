@@ -28,8 +28,7 @@
   <img src="https://img.shields.io/badge/Features-145-18265E?style=plastic&amp;labelColor=0E1738" alt="145 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
-  <img src="https://img.shields.io/badge/Phases_built-6_of_7-18265E?style=plastic&amp;labelColor=0E1738" alt="6 of 7 phases built">
-  <img src="https://img.shields.io/badge/Phases_proven-1_of_7-E5B64B?style=plastic&amp;labelColor=0E1738" alt="1 of 7 phases proven in church">
+  <img src="https://img.shields.io/badge/Updates-10_so_far-E5B64B?style=plastic&amp;labelColor=0E1738" alt="10 updates so far">
 </p>
 
 <p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/help.html">Help</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
@@ -149,17 +148,20 @@ All 145 features are on the [Features](https://joemighty.github.io/unveil-presen
 
 ## Progress
 
-A phase is passed only when its test on the church's own equipment passes. Features are built ahead of those tests, so several phases are open at once.
+What each update brought, with the newest first. The [Tested](https://joemighty.github.io/unveil-presenter/tested.html) page says what has been tried in church.
 
-| Phase | Goal | Built | Proven in church |
-| --- | --- | --- | --- |
-| 0 | Installs and updates itself | Yes | **3 of 4.** It opens on the church's Mac, shows songs on every screen and runs on two Windows computers. It has not updated itself yet |
-| 1 | Works on the church's own equipment | Yes | **2 of 5.** The church's songs came across, and all screens ran together for 20 minutes. To come: songs side by side with ProPresenter, the camera delay and four hours |
-| 2 | Malayalam and Hindi | Yes | **Done.** Readers approved the songs and the Bibles in both languages |
-| 3 | Everything the church uses now | Yes | **2 of 4.** The stage screen and the phone remote work. To come: the church's own looks and macros, and timers |
-| 4 | The week before a service | Yes | Not tried yet. It needs one real Sunday |
-| 5 | If something fails | Yes | Not tried yet. The spare computer has to take over in the middle of a song |
-| 6 | The first Sunday without ProPresenter | | Starts when the others are proven |
+| Update | Date | What it brought |
+| --- | --- | --- |
+| **Beta 9.1** | 30 December | A look for each kind of service. English, Malayalam, combined or a prayer meeting: one choice changes every screen. Cameras show their picture on Windows, and the media at the bottom can grow. |
+| **Beta 9** | 30 December | Chords, and songs in two scripts. Songs come in with their chords, in Malayalam or Hindi with English letters. The phone remote shows songs, verses and videos. |
+| **Beta 8** | 29 December | Every screen, easier to change. Edit how lyrics, verses and announcements look on each screen, right from its preview. A web link brings Unveil into OBS. |
+| **Beta 7** | 28 December | Plan it where you show it. Songs, verses and media go into the service from the Live window. A speaker’s message or a PowerPoint becomes slides. Voice lookup hears Malayalam, and YouTube videos play. |
+| **Beta 6** | 27 December | A page for the Bible. Every verse on its own slide, typed or spoken, with checks that say how sure the voice lookup is. One button for each layer of the picture. |
+| **Beta 5** | 27 December | Buttons, lights and a start time. A Stream Deck, MIDI and light cues. A service can start by itself at a set time. |
+| **Beta 4** | 27 December | Chords on a phone. The band reads its chart on a phone. The sound of songs and videos is evened out. |
+| **Beta 3** | 27 December | Two languages, each in its place. A theme says where each language goes. Verses have a background of their own, and announcements stay in the room. |
+| **Beta 2** | 27 December | Themes, a stream of its own and safety. The stream gets its own words over the camera. A lock, an emergency message, phones, a spare computer and a report after the service. |
+| **Beta 1** | 26 December | The first build. Songs, five Bibles, voice lookup, Malayalam and Hindi, macros, timers and messages. ProPresenter songs come across. |
 
 ---
 
