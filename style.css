@@ -373,3 +373,4 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
 .versions .proof .done::before, .versions .proof .done:last-child::before { border-color: var(--link); background: var(--link); }
 .doing.soon li { border-image: linear-gradient(90deg, var(--line), var(--line)) 8; }
 .versions .proven::before { border-color: var(--link); background: var(--link); }
+.versions .state { margin-top: 10px; color: var(--text); font-weight: 600; font-size: 1rem; }

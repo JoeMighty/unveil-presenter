@@ -28,7 +28,8 @@
   <img src="https://img.shields.io/badge/Features-138-18265E?style=plastic&amp;labelColor=0E1738" alt="138 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
-  <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
+  <img src="https://img.shields.io/badge/Phases_built-6_of_7-18265E?style=plastic&amp;labelColor=0E1738" alt="6 of 7 phases built">
+  <img src="https://img.shields.io/badge/Phases_proven-1_of_7-E5B64B?style=plastic&amp;labelColor=0E1738" alt="1 of 7 phases proven in church">
 </p>
 
 <p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/help.html">Help</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
@@ -150,15 +151,15 @@ All 138 features are on the [Features](https://joemighty.github.io/unveil-presen
 
 A phase is passed only when its test on the church's own equipment passes. Features are built ahead of those tests, so several phases are open at once.
 
-| Phase | Goal | Status |
-| --- | --- | --- |
-| 0 | Installs and updates itself | **In progress:** it opens on the church's Mac and shows songs on every screen. An update that installs by itself is next |
-| 1 | Proven on the church's own equipment | Built. Words, songs, camera, stage, phone remote and NDI work on the church's Mac. All screens ran together for 20 minutes. Voice in the room and four hours are to come |
-| 2 | Malayalam and Hindi | Built, songs and Bibles approved by readers of each language |
-| 3 | Everything the church uses now | Built, waiting for the test in church |
-| 4 | The week before a service | Built, waiting for one real Sunday |
-| 5 | A second computer, practice and remotes | Built. The YouTube player works on Windows. The spare computer is not yet tried in church |
-| 6 | Extras, only if needed | Not started |
+| Phase | Goal | Built | Proven in church |
+| --- | --- | --- | --- |
+| 0 | Installs and updates itself | Yes | **3 of 4.** It opens on the church's Mac, shows songs on every screen and runs on two Windows computers. It has not updated itself yet |
+| 1 | Works on the church's own equipment | Yes | **2 of 5.** The church's songs came across, and all screens ran together for 20 minutes. To come: songs side by side with ProPresenter, the camera delay and four hours |
+| 2 | Malayalam and Hindi | Yes | **Done.** Readers approved the songs and the Bibles in both languages |
+| 3 | Everything the church uses now | Yes | **2 of 4.** The stage screen and the phone remote work. To come: the church's own looks and macros, and timers |
+| 4 | The week before a service | Yes | Not tried yet. It needs one real Sunday |
+| 5 | If something fails | Yes | Not tried yet. The spare computer has to take over in the middle of a song |
+| 6 | The first Sunday without ProPresenter | | Starts when the others are proven |
 
 ---
 
