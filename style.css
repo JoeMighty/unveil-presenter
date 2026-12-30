@@ -29,13 +29,13 @@
   --mist: #c9d0ea;
   --slate: #45506f;
 
-  --page: var(--white);
-  --quiet: var(--paper);
-  --text: var(--ink);
-  --second: var(--slate);
-  --line: var(--mist);
-  --link: var(--navy);
-  --cloth: var(--navy);
+  --page: light-dark(var(--white), var(--ink));
+  --quiet: light-dark(var(--paper), var(--navy));
+  --text: light-dark(var(--ink), var(--white));
+  --second: light-dark(var(--slate), var(--mist));
+  --line: light-dark(var(--mist), var(--fold));
+  --link: light-dark(var(--navy), var(--white));
+  --cloth: light-dark(var(--navy), var(--fold));
 
   --rail: 77px; /* the height of the header that stays in view */
   --wide: 1600px;
@@ -44,18 +44,6 @@
   --gap: clamp(32px, 5vw, 80px);
   --side: minmax(0, 5fr);
   --main: minmax(0, 8fr);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: var(--ink);
-    --quiet: var(--navy);
-    --text: var(--white);
-    --second: var(--mist);
-    --line: var(--fold);
-    --link: var(--white);
-    --cloth: var(--fold);
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -115,6 +103,12 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   @container rail scroll-state(stuck: top) { .rail::after { opacity: 1; } }
 }
 .rail > a { padding: 12px 0; }
+.rail nav { margin-left: auto; }
+/* Light or dark. Without the script there is no button, and the device decides. */
+.colours { display: none; width: 44px; height: 44px; margin-right: -12px; padding: 12px; border: 0; background: none; color: var(--text); cursor: pointer; }
+[data-colours] .colours { display: block; }
+.colours svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+[data-colours="light"] .sun, [data-colours="dark"] .moon { display: none; }
 .rail img { width: auto; height: 28px; }
 .rail ul { display: flex; gap: 0 clamp(18px, 3vw, 40px); }
 .rail li a { display: block; padding: 10px 0; color: var(--text); font-weight: 400; }
@@ -124,7 +118,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .veil { position: absolute; z-index: 1; left: 0; top: 0; width: var(--veil); max-width: none; fill: var(--cloth); }
 
 /* Home. The picture lies on the veil, whole. */
-.opening { --veil: clamp(560px, 62vw, 1060px); position: relative; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24em); gap: 0 var(--gap); padding: 0 var(--edge) clamp(20px, 3vw, 40px); background: var(--quiet); }
+.opening { --veil: clamp(560px, 62vw, 1060px); position: relative; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24em); gap: 0 var(--gap); padding: 0 var(--edge) clamp(20px, 3vw, 40px); background: light-dark(var(--quiet), var(--ink)); }
 .opening > :not(.veil) { position: relative; z-index: 2; }
 .opening .words { padding: clamp(40px, 5vw, 88px) 0 clamp(36px, 4vw, 64px); color: var(--white); }
 .opening h1 { max-width: min(11.5em, calc(var(--veil) * 0.86 - var(--edge))); }
@@ -134,7 +128,6 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .opening .view { grid-column: 1 / -1; }
 .opening .view img { width: 100%; border: 1px solid var(--line); }
 .opening .view p { width: fit-content; margin: 12px 0 0 auto; } /* on the right, clear of the veil */
-@media (prefers-color-scheme: dark) { .opening { background: var(--ink); } }
 
 .block { padding: clamp(80px, 9vw, 152px) var(--edge) 0; }
 .pair { display: grid; grid-template-columns: var(--side) var(--main); gap: 20px var(--gap); max-width: var(--wide); }
@@ -142,8 +135,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .source { font-size: 1rem; }
 
 /* The main moment: three lit screens in a dim room. */
-.lit { --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); margin-top: 0; padding: clamp(64px, 8vw, 128px) var(--edge); background: var(--ink); color: var(--text); }
-@media (prefers-color-scheme: dark) { .lit { background: var(--navy); } }
+.lit { --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); margin-top: 0; padding: clamp(64px, 8vw, 128px) var(--edge); background: light-dark(var(--ink), var(--navy)); color: var(--text); }
 .lit h2 { font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem); line-height: 1.05; letter-spacing: -0.015em; }
 .lit .press { margin: 48px 0 24px; }
 
@@ -223,8 +215,7 @@ figcaption b { color: var(--text); font-weight: 600; }
 .rest h3, .rest p { display: inline; font-size: 1rem; line-height: inherit; }
 .rest h3 { margin-right: 0.4em; color: var(--text); font-weight: 600; }
 /* The stream is made in the dark, and runs off the right edge. */
-.night { --page: var(--ink); --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); margin-right: calc(var(--edge) * -1); padding: clamp(32px, 4.5vw, 72px) var(--edge) clamp(40px, 5vw, 80px) clamp(24px, 4vw, 64px); background: var(--page); color: var(--text); }
-@media (prefers-color-scheme: dark) { .night { --page: var(--navy); } }
+.night { --page: light-dark(var(--ink), var(--navy)); --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); margin-right: calc(var(--edge) * -1); padding: clamp(32px, 4.5vw, 72px) var(--edge) clamp(40px, 5vw, 80px) clamp(24px, 4vw, 64px); background: var(--page); color: var(--text); }
 
 
 .note > * + *, .pair h2 + .second { margin-top: 12px; }
@@ -326,7 +317,7 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .job h2 { font-size: 2.25rem; }
   .facts.broad > div, .press, .sunday, .tongues { grid-template-columns: minmax(0, 1fr); }
   .press figure:first-child { grid-column: auto; }
-  .rail nav { width: 100%; }
+  .rail nav { width: 100%; order: 1; }
   .rest { columns: 1; }
   /* Each row of a table becomes a line with its result below it. */
   table, tbody, tr, th, td { display: block; }
@@ -345,7 +336,6 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   footer p + p { margin-top: 12px; }
   footer a { display: inline-block; padding: 6px 0; }
 }
-@media (max-width: 374px) { .rail ul { gap: 0; font-size: 0.9375rem; } }
 @media print { .veil { display: none; } .opening .words, .opening .line { color: #000; } }
 .guide .scene { width: 100%; max-width: 700px; height: auto; margin: 24px 0 28px; border: 1px solid var(--line); }
 .guide .scene.small { max-width: 384px; }
@@ -366,3 +356,7 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
 }
 .doing.soon li { border-image: linear-gradient(90deg, var(--line), var(--line)) 8; }
 @media (min-width: 900px) { #ideas ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* A tablet: the pages and the button stay on one line. About is in the footer too. */
+@media (max-width: 960px) { .rail { column-gap: 12px; } .rail ul { column-gap: 16px; } .rail .wide-only { display: none; } }
+@media (max-width: 700px) { .rail ul { column-gap: 8px; } }
+@media (max-width: 374px) { .rail ul { column-gap: 0; font-size: 0.9375rem; } }
