@@ -60,7 +60,7 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 
 | Area | What it does |
 | --- | --- |
-| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, words beside the slides, jump letters, backgrounds between slides, credits at the end, chords as letters or numbers from a sheet, a PDF or a song book, printing and a licence report |
+| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, words beside the slides, jump letters, backgrounds between slides, credits at the end, chords as letters or numbers from a sheet or a PDF, printing and a licence report |
 | **Bible** | Five Bibles included and more from a file. Up to six on a slide, with a place for each language |
 | **Languages** | Malayalam and Hindi with their own fonts, and in English letters for people who do not read the script |
 | **Screens** | Themes, a look for each screen, content boxes, cameras and crop in a theme, a view of every output, one colour for all videos, names and events, 20 transitions, a screen sent elsewhere from its preview, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
