@@ -830,7 +830,7 @@
         form.querySelector('p').textContent = beta ? `${found} features came with 0.1.0-beta.${beta}.` : '';
         history.replaceState(null, '', beta ? `?version=0.1.0-beta.${beta}` : location.pathname + location.hash);
       };
-      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.([1-7])$/);
+      const asked = (new URLSearchParams(location.search).get('version') || '').match(/^0\.1\.0-beta\.(\d+(?:\.\d+)?)$/);
       form.hidden = false;
       since.addEventListener('change', show);
       since.value = asked ? asked[1] : '';

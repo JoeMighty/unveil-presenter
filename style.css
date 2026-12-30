@@ -253,11 +253,12 @@ tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 .one-version .job + .job { margin-top: 72px; }
 
 /* Roadmap. The line under each group says how real it is: whole, half, thin, dashed. */
-.about .route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 12px; margin-top: 44px; font-size: 1rem; color: var(--second); }
+.about .route { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; margin-top: 44px; font-size: 1rem; color: var(--second); }
 .route li { padding-top: 12px; border-top: 8px solid var(--link); }
-.route li:nth-child(2) { border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
-.route li:nth-child(3) { padding-top: 16px; border-top-width: 2px; }
-.route li:nth-child(4) { padding-top: 16px; border-top: 2px dashed var(--second); }
+.route .half { border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
+.route .soon { border-color: var(--line); }
+.route .test { padding-top: 18px; border-top-width: 2px; }
+.route .plan { padding-top: 16px; border-top: 2px dashed var(--second); }
 .route a { display: block; padding: 4px 0; font-size: 1.25rem; font-weight: 600; }
 .shipped { --text: var(--white); --second: var(--mist); --line: var(--fold); --link: var(--white); position: relative; overflow: clip; margin-top: clamp(48px, 6vw, 96px); background: var(--navy); color: var(--text); }
 .shipped > div { position: relative; z-index: 1; width: 58%; padding: clamp(48px, 6vw, 96px) 0 clamp(48px, 6vw, 96px) var(--edge); }
@@ -370,3 +371,5 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
 .versions .proof li:last-child::before { border-color: var(--line); background: none; }
 .versions .proof .done, .versions .proof .done:last-child { color: var(--text); }
 .versions .proof .done::before, .versions .proof .done:last-child::before { border-color: var(--link); background: var(--link); }
+.doing.soon li { border-image: linear-gradient(90deg, var(--line), var(--line)) 8; }
+.versions .proven::before { border-color: var(--link); background: var(--link); }
