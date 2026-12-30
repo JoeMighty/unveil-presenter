@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-2%2C011_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,011 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C568_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,568 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-138-18265E?style=plastic&amp;labelColor=0E1738" alt="138 features">
+  <img src="https://img.shields.io/badge/App_tests-2%2C032_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,032 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C574_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,574 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-145-18265E?style=plastic&amp;labelColor=0E1738" alt="145 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phases_built-6_of_7-18265E?style=plastic&amp;labelColor=0E1738" alt="6 of 7 phases built">
@@ -46,10 +46,10 @@
 
 | | |
 | --- | --- |
-| **App tests** | 2,011 passed on 30 December 2026 |
-| **Engine tests** | 1,568 passed on 30 December 2026 |
-| **App and engine together** | 234 passed on 30 December 2026 |
-| **Features** | 138 in the app |
+| **App tests** | 2,032 passed on 30 December 2026 |
+| **Engine tests** | 1,574 passed on 30 December 2026 |
+| **App and engine together** | 235 passed on 30 December 2026 |
+| **Features** | 145 in the app |
 | **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
@@ -73,7 +73,7 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide with pictures in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 138 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 145 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
