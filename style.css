@@ -252,10 +252,9 @@ tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 .one-version .lead p { margin-top: 4px; color: var(--second); font-size: 1rem; }
 .one-version .job + .job { margin-top: 72px; }
 
-/* Roadmap. The line under each group says how real it is: whole, half, thin, dashed. */
+/* Roadmap. The line under each group says how real it is: whole, pale, dashed. */
 .about .route { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; margin-top: 44px; font-size: 1rem; color: var(--second); }
 .route li { padding-top: 12px; border-top: 8px solid var(--link); }
-.route .half { border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
 .route .soon { border-color: var(--line); }
 .route .test { padding-top: 18px; border-top-width: 2px; }
 .route .plan { padding-top: 16px; border-top: 2px dashed var(--second); }
@@ -269,7 +268,7 @@ tbody:first-of-type th[scope="rowgroup"] { padding-top: 0; }
 .shipped li p { margin-top: 4px; color: var(--second); font-size: 1rem; }
 .shipped img { position: absolute; top: clamp(48px, 6vw, 96px); left: 63%; width: auto; max-width: none; height: calc(100% - 2 * clamp(48px, 6vw, 96px)); border: 1px solid var(--fold); }
 .doing ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); gap: 32px 40px; margin-top: 48px; }
-.doing li { padding-top: 16px; border-top: 8px solid; border-image: linear-gradient(90deg, var(--link) 50%, var(--line) 50%) 8; }
+.doing li { padding-top: 16px; border-top: 8px solid; border-image: linear-gradient(90deg, var(--link), var(--link)) 8; }
 .doing h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
 .doing li p, .planned li p { margin-top: 6px; color: var(--second); font-size: 1rem; }
 .versions { margin-top: 40px; }
@@ -366,3 +365,4 @@ footer { margin-top: clamp(72px, 9vw, 144px); padding: 28px var(--edge) 40px; bo
   .grouped .group ul { display: none; }
 }
 .doing.soon li { border-image: linear-gradient(90deg, var(--line), var(--line)) 8; }
+@media (min-width: 900px) { #ideas ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

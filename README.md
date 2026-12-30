@@ -163,6 +163,14 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 | **Beta 2** | 27 December | Themes, a stream of its own and safety. The stream gets its own words over the camera. A lock, an emergency message, phones, a spare computer and a report after the service. |
 | **Beta 1** | 26 December | The first build. Songs, five Bibles, voice lookup, Malayalam and Hindi, macros, timers and messages. ProPresenter songs come across. |
 
+**Beta 10, in progress:** updates with one button, the next verse ready to show, find a verse by its words, a code for each group, a stronger theme editor, one menu for every editor, controls for videos, word tools for lyrics, songs with chords.
+
+**Beta 11, after that:** search the Bible by meaning, a verse in the speaker’s own words, video in a theme, what the tests in church find.
+
+**The future:** the first Sunday, control of the video mixer, birthdays and anniversaries.
+
+**If there is demand:** a Linux version, captions of the sermon, verses on phones in the room, prepare it at home, spoken references in Hindi, a checklist before the doors open.
+
 ---
 
 <p align="center">Designed and developed by Jobin Bennykutty for Transformation Church.</p>
