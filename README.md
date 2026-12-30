@@ -154,7 +154,7 @@ A phase is passed only when its test on the church's own equipment passes. Featu
 | --- | --- | --- |
 | 0 | Installs and updates itself | **In progress:** it opens on the church's Mac and shows songs on every screen. An update that installs by itself is next |
 | 1 | Proven on the church's own equipment | Built. Words, songs, camera, stage, phone remote and NDI work on the church's Mac. All screens ran together for 20 minutes. Voice in the room and four hours are to come |
-| 2 | Malayalam and Hindi | Built, waiting for approval by readers of each language |
+| 2 | Malayalam and Hindi | Built, songs and Bibles approved by readers of each language |
 | 3 | Everything the church uses now | Built, waiting for the test in church |
 | 4 | The week before a service | Built, waiting for one real Sunday |
 | 5 | A second computer, practice and remotes | Mostly built: the YouTube player is missing |
