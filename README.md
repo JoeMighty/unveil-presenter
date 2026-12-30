@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-1%2C911_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,911 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C383_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,383 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-119-18265E?style=plastic&amp;labelColor=0E1738" alt="119 features">
+  <img src="https://img.shields.io/badge/App_tests-2%2C011_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,011 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C568_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,568 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-138-18265E?style=plastic&amp;labelColor=0E1738" alt="138 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Phase-0_of_6-E5B64B?style=plastic&amp;labelColor=0E1738" alt="Phase 0 of 6">
@@ -45,11 +45,11 @@
 
 | | |
 | --- | --- |
-| **App tests** | 1,911 passed on 29 December 2026 |
-| **Engine tests** | 1,383 passed on 29 December 2026 |
-| **App and engine together** | 232 passed on 29 December 2026 |
-| **Features** | 119 in the app |
-| **Guides** | 25 on the website, and help with 23 common problems |
+| **App tests** | 2,011 passed on 30 December 2026 |
+| **Engine tests** | 1,568 passed on 30 December 2026 |
+| **App and engine together** | 234 passed on 30 December 2026 |
+| **Features** | 138 in the app |
+| **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
 
@@ -59,20 +59,20 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 
 | Area | What it does |
 | --- | --- |
-| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, words beside the slides, jump letters, backgrounds between slides, credits at the end, chords, printing and a licence report |
+| **Songs** | Search by any words, folders, quick edit beside the slide, typing on the slide, words beside the slides, jump letters, backgrounds between slides, credits at the end, chords as letters or numbers from a sheet, a PDF or a song book, printing and a licence report |
 | **Bible** | Five Bibles included and more from a file. Up to six on a slide, with a place for each language |
 | **Languages** | Malayalam and Hindi with their own fonts, and in English letters for people who do not read the script |
 | **Screens** | Themes, a look for each screen, content boxes, cameras and crop in a theme, a view of every output, one colour for all videos, names and events, 20 transitions, a screen sent elsewhere from its preview, placeholders, the same picture on several displays, network screens, macros, timers, messages and props |
-| **Stream** | Its own style over the camera, a link for OBS beside NDI, names and titles, a private moment, several NDI pictures and chapters for the video |
+| **Stream** | Its own style over the camera, a link for OBS beside NDI, names and titles, a logo for people at home, a private moment, several NDI pictures and chapters for the video |
 | **Stage and band** | Words now and next, the time, notes from the booth, chords on phones and requests from the stage |
 | **Media** | Video behind the words, a preview in the tile, loop or once, folders, drop on a slide, even sound, a camera that stays on, headphones for the operator, PowerPoint, PDF and YouTube |
 | **Listening** | Offers a spoken Bible reference, in English or Malayalam, and marks the slide that is being sung. Both run on the computer and are off until turned on |
 | **Before the service** | Planning by dragging, a box to ask for songs, a speaker’s message as slides, words from PowerPoint, PDF and pictures of text, templates, readiness, a full run-through, sign off on a phone, church events and roles |
-| **During the service** | Lock, emergency message, simple view, phone remote, spare computer and return after a power cut |
+| **During the service** | Lock, emergency message, simple view, announcements beside the slides, masks for LED walls, a phone remote with backgrounds and Bible search, a spare computer, and return after a crash or a power cut |
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide with pictures in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 119 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 138 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
@@ -124,7 +124,7 @@ All 119 features are on the [Features](https://joemighty.github.io/unveil-presen
   &nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/remote-dark.webp">
-    <img src="images/remote-light.webp" alt="The phone remote with slides and buttons" width="260">
+    <img src="images/remote-light.webp" alt="The phone remote with the backgrounds as small pictures" width="260">
   </picture>
 </p>
 
@@ -157,7 +157,7 @@ A phase is passed only when its test on the church's own equipment passes. Featu
 | 2 | Malayalam and Hindi | Built, songs and Bibles approved by readers of each language |
 | 3 | Everything the church uses now | Built, waiting for the test in church |
 | 4 | The week before a service | Built, waiting for one real Sunday |
-| 5 | A second computer, practice and remotes | Mostly built: the YouTube player is missing |
+| 5 | A second computer, practice and remotes | Built. The YouTube player works on Windows. The spare computer is not yet tried in church |
 | 6 | Extras, only if needed | Not started |
 
 ---
