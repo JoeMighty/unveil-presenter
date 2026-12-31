@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-2%2C132_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,132 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C669_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,669 engine tests passed">
+  <img src="https://img.shields.io/badge/App_tests-2%2C146_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,146 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C670_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,670 engine tests passed">
   <img src="https://img.shields.io/badge/Features-161-18265E?style=plastic&amp;labelColor=0E1738" alt="161 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
@@ -45,9 +45,9 @@
 
 | | |
 | --- | --- |
-| **App tests** | 2,132 passed on 31 December 2026 |
-| **Engine tests** | 1,669 passed on 31 December 2026 |
-| **App and engine together** | 238 passed on 31 December 2026 |
+| **App tests** | 2,146 passed on 31 December 2026 |
+| **Engine tests** | 1,670 passed on 31 December 2026 |
+| **App and engine together** | 239 passed on 31 December 2026 |
 | **Features** | 161 in the app |
 | **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
