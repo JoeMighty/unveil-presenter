@@ -152,7 +152,7 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 
 | Update | Date | What it brought |
 | --- | --- | --- |
-| **Beta 12** | In its last tests | Apply a theme from its editor to the screens of a look. A verse in two languages has a text box for each, and on the stream it stands next to its reference. |
+| **Beta 12** | 31 December | Apply a theme from its editor to the screens of a look. A verse in two languages has a text box for each, and on the stream it stands next to its reference. |
 | **Beta 11** | 31 December | Default backgrounds, and chords as numbers. A song or a verse without a background gets the one that the church chose. One choice shows every chord as a number to the musicians. |
 | **Beta 10.2** | 31 December | Two languages, each in its own block. All the Malayalam at the top, then all the English letters below it, in one size. |
 | **Beta 10.1** | 31 December | Phones and second monitors on Windows. The pages on phones are no longer empty when Unveil runs on Windows, and the second monitor gets every picture. |
