@@ -25,7 +25,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/App_tests-2%2C132_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,132 app tests passed">
   <img src="https://img.shields.io/badge/Engine_tests-1%2C669_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,669 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-160-18265E?style=plastic&amp;labelColor=0E1738" alt="160 features">
+  <img src="https://img.shields.io/badge/Features-161-18265E?style=plastic&amp;labelColor=0E1738" alt="161 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
   <img src="https://img.shields.io/badge/Updates-11_so_far-E5B64B?style=plastic&amp;labelColor=0E1738" alt="11 updates so far">
@@ -48,7 +48,7 @@
 | **App tests** | 2,132 passed on 31 December 2026 |
 | **Engine tests** | 1,669 passed on 31 December 2026 |
 | **App and engine together** | 238 passed on 31 December 2026 |
-| **Features** | 160 in the app |
+| **Features** | 161 in the app |
 | **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
@@ -72,7 +72,7 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide with pictures in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 160 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 161 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
@@ -152,7 +152,7 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 
 | Update | Date | What it brought |
 | --- | --- | --- |
-| **Beta 11.1** | 31 December | A Bible verse in two languages has a text box for each, with a space between them. |
+| **Beta 12** | In its last tests | Apply a theme from its editor to the screens of a look. A verse in two languages has a text box for each, and on the stream it stands next to its reference. |
 | **Beta 11** | 31 December | Default backgrounds, and chords as numbers. A song or a verse without a background gets the one that the church chose. One choice shows every chord as a number to the musicians. |
 | **Beta 10.2** | 31 December | Two languages, each in its own block. All the Malayalam at the top, then all the English letters below it, in one size. |
 | **Beta 10.1** | 31 December | Phones and second monitors on Windows. The pages on phones are no longer empty when Unveil runs on Windows, and the second monitor gets every picture. |
