@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-2%2C112_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,112 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C649_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,649 engine tests passed">
+  <img src="https://img.shields.io/badge/App_tests-2%2C113_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,113 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C650_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,650 engine tests passed">
   <img src="https://img.shields.io/badge/Features-157-18265E?style=plastic&amp;labelColor=0E1738" alt="157 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
@@ -45,9 +45,9 @@
 
 | | |
 | --- | --- |
-| **App tests** | 2,112 passed on 31 December 2026 |
-| **Engine tests** | 1,649 passed on 31 December 2026 |
-| **App and engine together** | 236 passed on 31 December 2026 |
+| **App tests** | 2,113 passed on 31 December 2026 |
+| **Engine tests** | 1,650 passed on 31 December 2026 |
+| **App and engine together** | 235 of 236 passed on 31 December 2026 |
 | **Features** | 157 in the app |
 | **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
@@ -152,6 +152,7 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 
 | Update | Date | What it brought |
 | --- | --- | --- |
+| **Beta 10.2** | 31 December | Two languages, each in its own block. All the Malayalam at the top, then all the English letters below it, in one size. |
 | **Beta 10.1** | 31 December | Phones and second monitors on Windows. The pages on phones are no longer empty when Unveil runs on Windows, and the second monitor gets every picture. |
 | **Beta 10** | 30 December | The next verse, 4K video and a code for each group. The verse after the one on the screens is one press away. Singers and musicians scan their own code. 4K video stays smooth, a theme can have the live camera behind its words, and updates take one button. |
 | **Beta 9.1** | 30 December | A look for each kind of service. English, Malayalam, combined or a prayer meeting: one choice changes every screen. Cameras show their picture on Windows, and the media at the bottom can grow. |
