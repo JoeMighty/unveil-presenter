@@ -23,12 +23,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_tests-2%2C146_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,146 app tests passed">
-  <img src="https://img.shields.io/badge/Engine_tests-1%2C670_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,670 engine tests passed">
-  <img src="https://img.shields.io/badge/Features-161-18265E?style=plastic&amp;labelColor=0E1738" alt="161 features">
+  <img src="https://img.shields.io/badge/App_tests-2%2C203_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="2,203 app tests passed">
+  <img src="https://img.shields.io/badge/Engine_tests-1%2C701_passed-18265E?style=plastic&amp;labelColor=0E1738" alt="1,701 engine tests passed">
+  <img src="https://img.shields.io/badge/Features-173-18265E?style=plastic&amp;labelColor=0E1738" alt="173 features">
   <img src="https://img.shields.io/badge/Bibles-5_included-18265E?style=plastic&amp;labelColor=0E1738" alt="5 Bibles included">
   <img src="https://img.shields.io/badge/Languages-English_%7C_Malayalam_%7C_Hindi-18265E?style=plastic&amp;labelColor=0E1738" alt="English, Malayalam and Hindi">
-  <img src="https://img.shields.io/badge/Updates-11_so_far-E5B64B?style=plastic&amp;labelColor=0E1738" alt="11 updates so far">
+  <img src="https://img.shields.io/badge/Updates-16_so_far-E5B64B?style=plastic&amp;labelColor=0E1738" alt="16 updates so far">
 </p>
 
 <p align="center"><a href="https://joemighty.github.io/unveil-presenter/"><strong>Visit the website</strong></a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/features.html">Features</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/help.html">Help</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/guides.html">Guides</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/roadmap.html">Roadmap</a> &nbsp;·&nbsp; <a href="https://joemighty.github.io/unveil-presenter/tested.html">Tested</a></p>
@@ -45,10 +45,10 @@
 
 | | |
 | --- | --- |
-| **App tests** | 2,146 passed on 31 December 2026 |
-| **Engine tests** | 1,670 passed on 31 December 2026 |
-| **App and engine together** | 239 passed on 31 December 2026 |
-| **Features** | 161 in the app |
+| **App tests** | 2,203 passed on 1 January 2027 |
+| **Engine tests** | 1,701 passed on 1 January 2027 |
+| **App and engine together** | 239 passed on 1 January 2027 |
+| **Features** | 173 in the app |
 | **Guides** | 29 on the website, and help with 23 common problems |
 | **Bibles included** | 5: two in English, two in Malayalam, one in Hindi |
 | **Used in a service** | Not yet |
@@ -72,7 +72,7 @@ Automatic tests cannot see a projector or hear a microphone. What has been tried
 | **After and learning** | Service report, sermon sheet, past services, trainer, practice mode and a guide with pictures in the app |
 | **Assistants** | A program that understands plain language can prepare drafts. It cannot touch the screens |
 
-All 161 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
+All 173 features are on the [Features](https://joemighty.github.io/unveil-presenter/features.html) page.
 
 ## Screenshots
 
@@ -152,7 +152,8 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 
 | Update | Date | What it brought |
 | --- | --- | --- |
-| **Beta 12** | 31 December | Apply a theme from its editor to the screens of a look. A verse in two languages has a text box for each, and on the stream it stands next to its reference. |
+| **Beta 13** | 1 January | Themes that start with the service. Choose the English or the Malayalam service, and set the main screens, Stage and the stream side by side. The Bible answers to a thought, menus are shorter, and a template has places to fill. |
+| **Beta 12** | 31 December | Apply a theme from its editor. Choose the look, the screens and the content in one small menu. A verse in two languages has a text box for each, and on the stream it stands next to its reference. |
 | **Beta 11** | 31 December | Default backgrounds, and chords as numbers. A song or a verse without a background gets the one that the church chose. One choice shows every chord as a number to the musicians. |
 | **Beta 10.2** | 31 December | Two languages, each in its own block. All the Malayalam at the top, then all the English letters below it, in one size. |
 | **Beta 10.1** | 31 December | Phones and second monitors on Windows. The pages on phones are no longer empty when Unveil runs on Windows, and the second monitor gets every picture. |
@@ -168,9 +169,9 @@ What each update brought, with the newest first. The [Tested](https://joemighty.
 | **Beta 2** | 27 December | Themes, a stream of its own and safety. The stream gets its own words over the camera. A lock, an emergency message, phones, a spare computer and a report after the service. |
 | **Beta 1** | 26 December | The first build. Songs, five Bibles, voice lookup, Malayalam and Hindi, macros, timers and messages. ProPresenter songs come across. |
 
-**Beta 11, in progress:** a default background, search the Bible by meaning, a verse in the speaker’s own words, what the tests in church find.
+**Next:** what the test run in church finds.
 
-**The future:** the first Sunday, control of the video mixer, birthdays and anniversaries.
+**The future:** the first Sunday, control of the video mixer, one wide picture from several projectors, a timeline, recording, a verse in the speaker’s own words, birthdays and anniversaries.
 
 **If there is demand:** a Linux version, captions of the sermon, verses on phones in the room, prepare it at home, spoken references in Hindi, a checklist before the doors open.
 
