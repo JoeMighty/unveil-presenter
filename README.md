@@ -89,7 +89,7 @@ All 173 features are on the [Features](https://joemighty.github.io/unveil-presen
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/slides-dark.webp">
-    <img src="images/slides-light.webp" alt="Slides of a hymn with background tiles between them" width="960">
+    <img src="images/slides-light.webp" alt="Slides of a hymn in order, one marked Live and one Next" width="960">
   </picture>
 </p>
 
